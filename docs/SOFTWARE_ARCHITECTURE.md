@@ -1,0 +1,63 @@
+# Arquitectura de software
+
+## 1. Plataforma objetivo
+
+RCS está pensado para ejecutarse en Bazzite/Linux, integrado con la Virtual Steam Machine. No se plantea Windows como plataforma objetivo.
+
+## 2. Componentes lógicos
+
+### Cartridge Detector
+Responsable de observar eventos de dispositivos de almacenamiento, identificar el volumen recién conectado y localizar el manifiesto. Debe usar identificadores estables del dispositivo cuando sea posible y no depender de nombres de dispositivo volátiles como `/dev/sdb`.
+
+### Manifest Validator
+Comprueba el JSON, la versión del formato, los campos obligatorios y las rutas. No ejecuta contenido del cartucho durante la validación.
+
+### Cartridge Manager
+Mantiene el estado del cartucho: ausente, detectado, validado, listo, en ejecución, pendiente de expulsión o error.
+
+### Game Launcher
+Resuelve el perfil de ejecución validado y lanza el juego mediante una integración controlada con Bazzite/Steam/Proton cuando corresponda.
+
+### Eject Manager
+Coordina el cierre del juego, la comprobación de procesos, la sincronización, el desmontaje y la liberación mecánica.
+
+### UI Integration
+Presenta el cartucho detectado y los estados de operación dentro de la experiencia de Virtual Steam Machine. La interfaz final se definirá en una fase posterior.
+
+## 3. Flujo de estados
+
+```text
+ABSENT
+  -> DETECTED
+  -> VALIDATING
+  -> READY
+  -> RUNNING
+  -> RETURNING
+  -> READY
+  -> EJECTING
+  -> ABSENT
+
+Cualquier fase puede pasar a ERROR cuando falle una operación.
+```
+
+El estado `READY` indica que el manifiesto y los requisitos básicos se han validado; no garantiza que el juego vaya a funcionar correctamente.
+
+## 4. Principios de implementación
+
+- Separar detección, validación, lanzamiento y expulsión.
+- Mantener la lógica independiente de la interfaz gráfica.
+- No ejecutar comandos construidos mediante concatenación insegura de cadenas.
+- Registrar eventos y errores con suficiente contexto para depuración.
+- Gestionar desconexiones inesperadas sin asumir que el volumen sigue disponible.
+- Hacer que la expulsión sea una operación explícita y coordinada.
+- Versionar el esquema del manifiesto.
+
+## 5. Integración con Steam y Proton
+
+El mecanismo concreto de lanzamiento está pendiente de pruebas en la instalación Bazzite de destino. Se evaluará la forma más fiable de registrar o invocar cada juego sin depender de rutas de montaje que cambien entre conexiones.
+
+Cada perfil podrá definir, mediante campos permitidos y validados, el tipo de ejecución y sus opciones. No se permitirá que un manifiesto proporcione comandos shell arbitrarios.
+
+## 6. Estado de implementación
+
+En v0.1 estos componentes son módulos arquitectónicos propuestos. No se incluye aún un detector USB ni un lanzador funcional. La implementación empezará por el validador del manifiesto y una prueba de detección no destructiva.
