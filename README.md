@@ -55,3 +55,23 @@ RCS v0.1 establece la visión, los bloques funcionales, el catálogo inicial y e
 ## Idioma
 
 La documentación de desarrollo se mantiene principalmente en español. Los nombres de archivos, identificadores y campos de configuración se mantienen en inglés para facilitar la interoperabilidad.
+
+## Licencias
+
+RCS utiliza licencias distintas según el tipo de material:
+
+- **Software:** [MIT License](LICENSE).
+- **Hardware y diseños 3D:** [CERN-OHL-S-2.0](LICENSE-HARDWARE).
+- **Documentación:** [CC BY 4.0](LICENSE-DOCUMENTATION).
+- **Imágenes y recursos gráficos:** consulta [LICENSE-MEDIA](LICENSE-MEDIA.md).
+
+La fabricación y venta comercial de productos basados en los diseños de
+hardware está permitida. Si distribuyes diseños modificados o productos
+cubiertos por CERN-OHL-S-2.0, debes cumplir sus obligaciones de reciprocidad
+y poner a disposición el código fuente completo correspondiente bajo la misma
+licencia, conforme a sus términos.
+
+Las licencias anteriores solo cubren el material original de RCS que
+corresponda a cada categoría. No conceden derechos sobre juegos, carátulas,
+personajes, logotipos, marcas ni otros contenidos de terceros. Consulta
+[LICENSE-MEDIA](LICENSE-MEDIA.md) antes de reutilizar recursos visuales.
