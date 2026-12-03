@@ -1,0 +1,21 @@
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+This repository's original hardware design files are licensed under
+CERN-OHL-S-2.0.
+
+The complete, unmodified licence text is maintained by CERN and is available
+from the official CERN OHL page:
+https://cern-ohl.web.cern.ch/
+
+Direct official licence text (CERN-OHL-S v2):
+https://ohwr.org/cern_ohl_s_v2.txt
+
+By distributing a product based on covered RCS hardware designs, or modified
+covered source, you must comply with CERN-OHL-S-2.0. In particular, the
+complete corresponding source for the covered design and modifications must
+be made available under the same licence, subject to the licence's definitions
+and exceptions. Commercial manufacture and sale are permitted.
+
+This file is a notice identifying the applicable licence; it does not modify
+or replace the official CERN-OHL-S-2.0 legal text. The official text governs.
