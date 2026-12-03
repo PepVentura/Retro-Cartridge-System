@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "cartridge_id": "RCS-XXX",
+  "title": "Example Game",
+  "platform": "PC",
+  "category": "Classic",
+  "storage_class": "Classic",
+  "version": "0.1.0",
+  "execution": {
+    "type": "pending",
+    "entrypoint": null,
+    "runtime": null
+  },
+  "artwork": {
+    "cover": "artwork/cover.png"
+  },
+  "requirements": {
+    "bazzite_tested": false,
+    "proton_required": null,
+    "dependencies": []
+  },
+  "status": "template"
+}
