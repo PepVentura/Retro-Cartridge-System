@@ -1,0 +1,57 @@
+# Retro Cartridge System (RCS)
+
+**Un sistema físico y modular de cartuchos para lanzar juegos de PC en Bazzite/Linux.**
+
+RCS es un proyecto experimental que busca recuperar la experiencia de insertar un cartucho en una consola clásica, combinándola con almacenamiento USB, carcasas coleccionables y un lanzador de juegos integrado con **Virtual Steam Machine**.
+
+> **Estado del proyecto:** documentación inicial v0.1. El diseño conceptual está definido, pero el hardware y el software todavía deben prototiparse y validarse.
+
+## Objetivos
+
+- Insertar un cartucho físico para identificar y seleccionar un juego.
+- Almacenar en cada cartucho los archivos del juego/port y sus metadatos.
+- Detectar el dispositivo de forma segura en Bazzite/Linux.
+- Validar un manifiesto `cartridge.json` antes de iniciar nada.
+- Aplicar un perfil de ejecución específico para cada juego.
+- Lanzar el juego y permitir volver al menú de la Virtual Steam Machine.
+- Crear cartuchos coleccionables con un formato exterior común.
+
+## Concepto
+
+El cartucho contiene una unidad USB. El cargador es un periférico mecánico de conexión, guiado y expulsión: **no necesita un ordenador independiente**. El PC ejecuta el software RCS y detecta la unidad conectada.
+
+## Catálogo inicial
+
+| ID provisional | Juego | Plataforma / versión de referencia |
+|---|---|---|
+| RCS-001 | Pokopia | Port preparado por el usuario; detalles técnicos pendientes |
+| RCS-002 | Disney's Aladdin (1993) | Super Nintendo (SNES) |
+| RCS-003 | Kirby 64 | Nintendo 64 |
+| RCS-004 | Kirby and the Forgotten Land | Port preparado por el usuario; detalles técnicos pendientes |
+
+La inclusión en el catálogo no implica que los archivos sean nativos de Linux ni que se haya validado su ejecución en Bazzite. Cada paquete deberá probarse individualmente.
+
+## Documentación
+
+- [Hardware](docs/HARDWARE.md)
+- [Sistema de cartuchos](docs/CARTRIDGE_SYSTEM.md)
+- [Arquitectura de software](docs/SOFTWARE_ARCHITECTURE.md)
+- [Catálogo de juegos](docs/GAME_CATALOG.md)
+- [Hoja de ruta](docs/ROADMAP.md)
+- [Manifiesto de ejemplo](examples/cartridge.json)
+
+## Principios de diseño
+
+1. **Bazzite/Linux como plataforma objetivo.** No se plantea Windows como sistema operativo del proyecto.
+2. **Formato exterior común.** Los cartuchos comparten carcasa y sistema de inserción; el soporte interior puede variar.
+3. **Almacenamiento proporcionado al juego.** No instalar SSD en cartuchos que funcionen perfectamente con una memoria USB económica.
+4. **Seguridad antes de expulsar.** No retirar una unidad mientras el juego o el sistema estén escribiendo en ella.
+5. **Compatibilidad verificada, no supuesta.** Cada juego tendrá un perfil y un estado de pruebas documentados.
+
+## Estado de esta entrega
+
+RCS v0.1 establece la visión, los bloques funcionales, el catálogo inicial y el formato preliminar del manifiesto. No incluye todavía firmware, electrónica definitiva, modelos CAD validados ni un lanzador ejecutable.
+
+## Idioma
+
+La documentación de desarrollo se mantiene principalmente en español. Los nombres de archivos, identificadores y campos de configuración se mantienen en inglés para facilitar la interoperabilidad.
