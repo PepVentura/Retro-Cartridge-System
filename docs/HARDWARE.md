@@ -1,0 +1,72 @@
+# Hardware
+
+## 1. Concepto general
+
+El sistema se divide en dos elementos físicos:
+
+- **Cartucho:** carcasa coleccionable que contiene una unidad de almacenamiento USB.
+- **Cargador:** periférico de sobremesa que guía el cartucho, realiza la conexión y ofrece retención y expulsión.
+
+El PC con Bazzite es quien detecta y gestiona la unidad. El cargador no necesita una Raspberry Pi ni otro ordenador dedicado.
+
+## 2. Diseño industrial de referencia
+
+La dirección visual aprobada es retrofuturista original, no una réplica literal de una consola histórica:
+
+- Cargador en tonos gris y negro.
+- Ranura de inserción frontal o superior.
+- Iluminación LED azul de estado.
+- Botón físico **EJECT**.
+- Cartuchos con carátulas intercambiables, nombre, plataforma, categoría, número de colección y capacidad.
+
+El concepto visual sirve como referencia estética; no constituye todavía un plano mecánico.
+
+## 3. Cartucho
+
+Requisitos preliminares:
+
+- Mismo volumen exterior y geometría de guiado para toda la colección.
+- Interior modular para alojar distintos dispositivos USB.
+- Acceso al conector USB sin forzar ni cargar lateralmente el puerto.
+- Retención mecánica que evite desconexiones accidentales.
+- Identificación legible del cartucho.
+- Posibilidad de sustituir la etiqueta o carátula.
+
+Se contemplan soportes interiores intercambiables para memorias USB compactas y, si un juego lo justifica, unidades SSD. Las dimensiones finales se definirán midiendo el dispositivo real que se vaya a montar.
+
+## 4. Clases de almacenamiento orientativas
+
+| Clase | Medio previsto | Uso |
+|---|---|---|
+| Classic | Pendrive económico | Juegos pequeños y ports ligeros |
+| Standard | Pendrive de mayor capacidad/rendimiento | Juegos de tamaño medio |
+| Premium | SSD | Juegos grandes o cargas que justifiquen el coste |
+
+La clase no debe asignarse únicamente por prestigio: capacidad, velocidad sostenida, temperatura, fiabilidad y precio deben justificarla.
+
+## 5. Primera unidad candidata
+
+Se ha considerado como candidata una **Kingston DataTraveler Exodia M de 64 GB, USB 3.2 Gen 1, USB-A**. Es una referencia de compra preliminar, no una pieza adquirida ni una dimensión confirmada.
+
+Antes de diseñar el alojamiento definitivo habrá que medir la unidad física, comprobar su orientación de conexión y validar que la carcasa permita insertarla y extraerla sin tensión.
+
+## 6. Cargador: bloques funcionales
+
+1. Guías de entrada.
+2. Conector USB de acoplamiento.
+3. Retención mecánica.
+4. Mecanismo de expulsión accionado por EJECT.
+5. Indicador LED de estado/actividad.
+6. Carcasa y base.
+
+La secuencia de expulsión deberá coordinarse con el software: primero solicitar desmontaje seguro, después liberar mecánicamente el cartucho. No debe expulsarse una unidad montada o en uso.
+
+## 7. Electrónica: por definir
+
+La electrónica no está cerrada. Se evaluará si el LED y el botón pueden conectarse directamente al PC mediante un pequeño controlador USB/HID o si conviene un microcontrolador dedicado. No se fija todavía ningún modelo de placa, pinout ni esquema.
+
+## 8. Diseño e impresión 3D
+
+El diseño CAD se desarrollará de forma paramétrica, preferentemente en OpenSCAD, y se validará para impresión en la Anycubic Kobra X.
+
+No se publican dimensiones ni STL definitivos en esta versión. Primero se validarán el dispositivo USB real, las tolerancias, el recorrido de inserción y la solución de expulsión.
