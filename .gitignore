@@ -1,0 +1,21 @@
+# OpenSCAD temporary and backup files
+*.scad~
+*.bak
+*.tmp
+
+# Build/export artifacts (keep source CAD)
+*.3mf
+*.gcode
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local development
+.env
+.DS_Store
+Thumbs.db
