@@ -10,7 +10,7 @@
 
 RCS es un proyecto experimental que busca recuperar la experiencia de insertar un cartucho en una consola clásica, combinándola con almacenamiento USB, carcasas coleccionables y un lanzador de juegos integrado con **Virtual Steam Machine**.
 
-> **Estado del proyecto:** documentación inicial v0.1. El diseño conceptual está definido, pero el hardware y el software todavía deben prototiparse y validarse.
+> **Estado del proyecto:** documentación v0.2 (pendiente de validación). El diseño conceptual está definido, pero el hardware y el software todavía deben prototiparse y validarse.
 
 ## Objetivos
 
@@ -39,6 +39,8 @@ La inclusión en el catálogo no implica que los archivos sean nativos de Linux 
 
 ## Documentación
 
+- [Estado del proyecto](docs/PROJECT_STATUS.md)
+- [Especificación de diseño](docs/DESIGN_SPECIFICATION.md)
 - [Hardware](docs/HARDWARE.md)
 - [Sistema de cartuchos](docs/CARTRIDGE_SYSTEM.md)
 - [Arquitectura de software](docs/SOFTWARE_ARCHITECTURE.md)
@@ -50,11 +52,13 @@ La inclusión en el catálogo no implica que los archivos sean nativos de Linux 
 
 1. **Bazzite/Linux como plataforma objetivo.** No se plantea Windows como sistema operativo del proyecto.
 2. **Formato exterior común.** Los cartuchos comparten carcasa y sistema de inserción; el soporte interior puede variar.
-3. **Almacenamiento proporcionado al juego.** No instalar SSD en cartuchos que funcionen perfectamente con una memoria USB económica.
+3. **SSD para el desarrollo actual.** Priorizar coste y fiabilidad; la clasificación histórica de memorias USB queda pendiente de revisión.
 4. **Seguridad antes de expulsar.** No retirar una unidad mientras el juego o el sistema estén escribiendo en ella.
 5. **Compatibilidad verificada, no supuesta.** Cada juego tendrá un perfil y un estado de pruebas documentados.
 
 ## Estado de esta entrega
+
+La revisión documental v0.2 incorpora el registro de decisiones y la referencia estética maestra, sin validar aún dimensiones ni hardware. Los cambios se presentan mediante pull request para aprobación del usuario. No simplificar la estética original.
 
 RCS v0.1 establece la visión, los bloques funcionales, el catálogo inicial y el formato preliminar del manifiesto. No incluye todavía firmware, electrónica definitiva, modelos CAD validados ni un lanzador ejecutable.
 
