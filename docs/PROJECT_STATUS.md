@@ -1,0 +1,63 @@
+# Game Modules — Estado del proyecto
+
+**Revisión documental:** 0.2 · 2026-12-04
+**Nombre histórico:** Retro Cartridge System (RCS).
+**Fase:** concepto y maqueta volumétrica; sin validación física.
+
+## Fuentes y alcance
+- S1: conversación «Diseño De Cartuchos Retro», antecedentes del 3–4 de diciembre de 2026.
+- S2: conversación «Evaluar módulo para juegos», 4 de diciembre de 2026.
+- S3: README del repositorio RCS.
+- S4: RCS_base_v01.scad, maqueta volumétrica.
+- S5: instrucciones y fuentes del proyecto Game Modules.
+- S6: conversación de coordinación del 4 de diciembre: el usuario confirma la incorporación de las fuentes y el procedimiento de revisión en GitHub.
+
+La recuperación de conversaciones es parcial. Los precios son históricos.
+
+## Registro de decisiones
+| ID | Decisión | Estado |
+|---|---|---|
+| D01 | Cartuchos físicos con base personalizada | Confirmada |
+| D02 | Bazzite/Linux | Requisito confirmado, no validado |
+| D03 | SSD y coste contenido sin sacrificar fiabilidad | Confirmada |
+| D04 | Kingston DataTraveler Exodia M 64 GB para juegos pequeños | Antecedente; alcance pendiente de reconciliar con D03 |
+| D05 | Conservar estética y tamaño exterior del primer concepto | Confirmada |
+| D06 | Interior adaptable y modular | Confirmada |
+| D07 | OpenSCAD paramétrico, STL y Anycubic Kobra X | Requisito vigente |
+| D08 | Fabricación y venta comercial con modificaciones hardware abiertas | Confirmada, sujeta a licencias |
+| D09 | Adelantar la base antes de recibir SSD | Confirmada |
+| D10 | ChatGPT prepara y sube cambios; usuario revisa y valida antes de integrar en main | Confirmada |
+
+D04 no autoriza sustituir el SSD actual por un pendrive.
+
+## Estado
+- Concepto original: referencia visual incorporada a las fuentes según el usuario.
+- Base: maqueta SCAD v0.1 de cinco piezas, sin validación.
+- Cartucho: formato común; dimensiones pendientes.
+- SSD: opción de 32,19 € seleccionada, llegada prevista 2026-12-05; modelo y capacidad pendientes.
+- Electrónica: sin selección definitiva.
+- Software: arquitectura inicial, sin lanzador validado.
+- STL: no hay finales validados.
+
+## Discrepancias
+Propuesta inicial: base 180 × 126 × 56 mm, cartucho 84 × 58 × 16 mm. No consta aprobación explícita de las cifras. SCAD v0.1: base 160 × 110 × 55 mm, ranura parametrizada para 104 × 18 mm. No adoptar la reducción automáticamente.
+
+## Arquitectura y catálogo
+Periférico USB sin ordenador independiente; el anfitrión detecta la unidad, valida cartridge.json, aplica perfil y retorna al menú de Virtual Steam Machine. No demostrado todavía.
+- RCS-001 Pokopia (port del usuario).
+- RCS-002 Disney's Aladdin (1993), SNES.
+- RCS-003 Kirby 64, Nintendo 64.
+- RCS-004 Kirby and the Forgotten Land (port del usuario).
+Ningún juego se considera validado.
+
+## Próximos pasos propuestos
+- [ ] Cotejar imagen original y maqueta.
+- [ ] Confirmar envolvente exterior.
+- [ ] Identificar, medir y probar SSD en Bazzite.
+- [ ] Definir conector, guía, soporte y expulsión segura.
+- [ ] Probar ajuste y exportar STL validados.
+- [ ] Validar detección, manifiesto, lanzamiento y desmontaje.
+
+## Control documental
+ChatGPT prepara cambios en ramas y solicitudes de cambios; el usuario valida antes de integrar. Registrar fecha, fuente y aprobación. No modificar decisiones aprobadas sin consulta.
+Licencias declaradas: MIT software, CERN-OHL-S-2.0 hardware, CC BY 4.0 documentación, LICENSE-MEDIA.md imágenes. No conceden derechos sobre marcas ni juegos de terceros.
