@@ -71,3 +71,7 @@ Propuesta de protocolo versionado: mensajes JSON delimitados por salto de línea
 ## 8. Pantalla seleccionada
 
 D12: SSD1305 128 × 32 por SPI de fábrica. U8g2 propuesta; verificar variante del controlador y orientación. Ajustar o desplazar títulos largos según ancho real de fuente. Firmware y pruebas pendientes.
+
+## Software v0.1 — entrega experimental
+
+Prototipo Python de validación de manifiestos, enumeración de volúmenes montados y simulación de estados; firmware ESP32-C3 preliminar. Sin lanzamiento ni desmontaje real, sin autorización de extracción, sin validación física. Hub Elebase 60 cm y ESP32-C3 con expansión candidatos para pruebas. Véase [guía](../software/README.md). Pendiente de revisión y pruebas.
