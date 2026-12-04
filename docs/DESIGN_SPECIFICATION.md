@@ -1,6 +1,6 @@
 # Game Modules — Especificación de diseño
 
-**Revisión documental:** 0.2 · 2026-12-04. No es plano de fabricación.
+**Revisión documental:** 0.3 · 2026-12-04. No es plano de fabricación.
 
 ## Referencia estética prioritaria
 El primer diseño conceptual aprobado es la referencia maestra. No simplificar el exterior ni cambiar su tamaño sin consultar al usuario. Imagen: [rcs-concept-v0.1.jpg](../assets/concept/rcs-concept-v0.1.jpg). El usuario confirma la incorporación de la imagen y del SCAD a las fuentes del proyecto; queda pendiente el cotejo visual detallado.
@@ -41,3 +41,7 @@ Guías que absorban esfuerzos, bandeja intercambiable, muestras de ajuste, defin
 - [ ] Prueba física y Bazzite documentados.
 
 Véanse [estado](PROJECT_STATUS.md) y [hardware](HARDWARE.md).
+
+## Pantalla funcional (decisión aprobada D11)
+
+Conservar la ventana panorámica negra empotrada con texto azul del concepto original. Incorporar soporte interior desmontable y cubierta ahumada propuesta, verificando legibilidad. Reservar alojamiento para OLED candidata de 2,23 pulgadas y ESP32-C3 sin fijar cotas hasta medir módulos reales. No ampliar ni simplificar el frontal sin aprobación. Mostrar identificación del juego, carga, ejecución, errores y extracción segura; títulos largos mediante ajuste o desplazamiento. No modificar la geometría CAD en esta revisión documental.
