@@ -2,6 +2,12 @@
 
 **Un sistema físico y modular de cartuchos para lanzar juegos de PC en Bazzite/Linux.**
 
+<p align="center">
+  <img src="assets/concept/rcs-concept-v0.1.jpg"
+       alt="Diseño conceptual del Retro Cartridge System: cargador retrofuturista y cartuchos intercambiables"
+       width="900">
+</p>
+
 RCS es un proyecto experimental que busca recuperar la experiencia de insertar un cartucho en una consola clásica, combinándola con almacenamiento USB, carcasas coleccionables y un lanzador de juegos integrado con **Virtual Steam Machine**.
 
 > **Estado del proyecto:** documentación inicial v0.1. El diseño conceptual está definido, pero el hardware y el software todavía deben prototiparse y validarse.
