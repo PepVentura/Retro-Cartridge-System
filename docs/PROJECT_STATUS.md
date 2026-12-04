@@ -67,3 +67,7 @@ Licencias declaradas: MIT software, CERN-OHL-S-2.0 hardware, CC BY 4.0 documenta
 ## Decisión D12 — 2026-12-04
 
 Usuario aprueba OLED azul SSD1305 2,23 pulgadas 128 × 32 y uso SPI de fábrica. Selección confirmada; compra, medidas físicas y validación eléctrica pendientes. GPIO y soporte M2 provisionales. Véanse hardware y especificación.
+
+## Software v0.1 — entrega experimental
+
+Prototipo Python de validación de manifiestos, enumeración de volúmenes montados y simulación de estados; firmware ESP32-C3 preliminar. Sin lanzamiento ni desmontaje real, sin autorización de extracción, sin validación física. Hub Elebase 60 cm y ESP32-C3 con expansión candidatos para pruebas. Véase [guía](../software/README.md). Pendiente de revisión y pruebas.

@@ -10,7 +10,7 @@
 
 RCS es un proyecto experimental que busca recuperar la experiencia de insertar un cartucho en una consola clásica, combinándola con almacenamiento USB, carcasas coleccionables y un lanzador de juegos integrado con **Virtual Steam Machine**.
 
-> **Estado del proyecto:** documentación v0.2 (pendiente de validación). El diseño conceptual está definido, pero el hardware y el software todavía deben prototiparse y validarse.
+> **Estado del proyecto:** documentación v0.3 integrada; software v0.1 experimental. El diseño conceptual está definido, pero el hardware y el software todavía deben prototiparse y validarse.
 
 ## Objetivos
 
@@ -60,7 +60,7 @@ La inclusión en el catálogo no implica que los archivos sean nativos de Linux 
 
 La revisión documental v0.2 incorpora el registro de decisiones y la referencia estética maestra, sin validar aún dimensiones ni hardware. Los cambios se presentan mediante pull request para aprobación del usuario. No simplificar la estética original.
 
-RCS v0.1 establece la visión, los bloques funcionales, el catálogo inicial y el formato preliminar del manifiesto. No incluye todavía firmware, electrónica definitiva, modelos CAD validados ni un lanzador ejecutable.
+RCS v0.1 establece la visión, los bloques funcionales, el catálogo inicial y el formato preliminar del manifiesto. Incluye ahora un prototipo de firmware y simulador Python, sin electrónica definitiva, CAD validado ni lanzador ejecutable. Véase [Software v0.1](software/README.md).
 
 ## Idioma
 
