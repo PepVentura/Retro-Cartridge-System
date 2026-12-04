@@ -71,3 +71,7 @@ Usuario aprueba OLED azul SSD1305 2,23 pulgadas 128 × 32 y uso SPI de fábrica.
 ## Software v0.1 — entrega experimental
 
 Prototipo Python de validación de manifiestos, enumeración de volúmenes montados y simulación de estados; firmware ESP32-C3 preliminar. Sin lanzamiento ni desmontaje real, sin autorización de extracción, sin validación física. Hub Elebase 60 cm y ESP32-C3 con expansión candidatos para pruebas. Véase [guía](../software/README.md). Pendiente de revisión y pruebas.
+
+## Nueva fuente documental: Retro-Cartridge-Guides
+
+Enlace aportado por el usuario el 2026-12-04: https://github.com/PepVentura/Retro-Cartridge-Guides. README y tres guías revisados. Confirman la intención de ejecutar ports PC, no emuladores convencionales, para Aladdin, Kirby 64 e Inhale/Kirby Forgotten Land. Detalles por entrada en [GAME_CATALOG.md](GAME_CATALOG.md). El repositorio de guías no incluye Pokopia. RCS todavía no ha validado la ejecución de esos ports en el UM790 ni en cartuchos reales.
