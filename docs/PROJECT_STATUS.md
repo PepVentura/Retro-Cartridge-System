@@ -1,6 +1,6 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.2 · 2026-12-04
+**Revisión documental:** 0.3 · 2026-12-04
 **Nombre histórico:** Retro Cartridge System (RCS).
 **Fase:** concepto y maqueta volumétrica; sin validación física.
 
@@ -27,6 +27,7 @@ La recuperación de conversaciones es parcial. Los precios son históricos.
 | D08 | Fabricación y venta comercial con modificaciones hardware abiertas | Confirmada, sujeta a licencias |
 | D09 | Adelantar la base antes de recibir SSD | Confirmada |
 | D10 | ChatGPT prepara y sube cambios; usuario revisa y valida antes de integrar en main | Confirmada |
+| D11 | OLED panorámica azul funcional, ESP32-C3, LED azul y EJECT de serie | Confirmada el 2026-12-04; referencias exactas pendientes |
 
 D04 no autoriza sustituir el SSD actual por un pendrive.
 
@@ -35,7 +36,7 @@ D04 no autoriza sustituir el SSD actual por un pendrive.
 - Base: maqueta SCAD v0.1 de cinco piezas, sin validación.
 - Cartucho: formato común; dimensiones pendientes.
 - SSD: opción de 32,19 € seleccionada, llegada prevista 2026-12-05; modelo y capacidad pendientes.
-- Electrónica: sin selección definitiva.
+- Electrónica: arquitectura aprobada D11; componentes exactos y pruebas pendientes.
 - Software: arquitectura inicial, sin lanzador validado.
 - STL: no hay finales validados.
 
@@ -55,9 +56,14 @@ Ningún juego se considera validado.
 - [ ] Confirmar envolvente exterior.
 - [ ] Identificar, medir y probar SSD en Bazzite.
 - [ ] Definir conector, guía, soporte y expulsión segura.
+- [ ] Seleccionar y medir OLED y ESP32-C3; probar comunicación USB y estados en Bazzite.
 - [ ] Probar ajuste y exportar STL validados.
 - [ ] Validar detección, manifiesto, lanzamiento y desmontaje.
 
 ## Control documental
 ChatGPT prepara cambios en ramas y solicitudes de cambios; el usuario valida antes de integrar. Registrar fecha, fuente y aprobación. No modificar decisiones aprobadas sin consulta.
 Licencias declaradas: MIT software, CERN-OHL-S-2.0 hardware, CC BY 4.0 documentación, LICENSE-MEDIA.md imágenes. No conceden derechos sobre marcas ni juegos de terceros.
+
+## Decisión D12 — 2026-12-04
+
+Usuario aprueba OLED azul SSD1305 2,23 pulgadas 128 × 32 y uso SPI de fábrica. Selección confirmada; compra, medidas físicas y validación eléctrica pendientes. GPIO y soporte M2 provisionales. Véanse hardware y especificación.
