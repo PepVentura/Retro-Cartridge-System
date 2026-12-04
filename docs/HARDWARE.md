@@ -1,6 +1,6 @@
 # Hardware
 
-**Revisión documental 0.2 · 2026-12-04**
+**Revisión documental 0.3 · 2026-12-04**
 
 El SSD es el requisito vigente del prototipo. Las clases y referencias de pendrive descritas abajo son antecedentes, no sustituciones aprobadas.
 
@@ -65,9 +65,9 @@ Antes de diseñar el alojamiento definitivo habrá que medir la unidad física, 
 
 La secuencia de expulsión deberá coordinarse con el software: primero solicitar desmontaje seguro, después liberar mecánicamente el cartucho. No debe expulsarse una unidad montada o en uso.
 
-## 7. Electrónica: por definir
+## 7. Electrónica: arquitectura aprobada
 
-La electrónica no está cerrada. Se evaluará si el LED y el botón pueden conectarse directamente al PC mediante un pequeño controlador USB/HID o si conviene un microcontrolador dedicado. No se fija todavía ningún modelo de placa, pinout ni esquema.
+Configuración aprobada el 2026-12-04: pantalla OLED panorámica azul, ESP32-C3, iluminación azul y pulsador EJECT de serie. Candidatos: OLED 2,23 pulgadas 128 × 32 y ESP32-C3 Super Mini. Referencias comerciales, controlador de pantalla, interfaz I²C/SPI, pinout, alimentación y dimensiones reales pendientes de verificación. El SSD se conecta al anfitrión por USB, no al ESP32.
 
 ## 8. Diseño e impresión 3D
 
@@ -87,10 +87,14 @@ No se publican dimensiones ni STL definitivos en esta versión. Primero se valid
 
 [Anuncio mSATA compartido](https://a.aliexpress.com/_EGA8FK2). Precios no acumulativos; coste total desconocido.
 
-Pantalla frontal, conector, EJECT, iluminación, difusor, fijaciones y material pendientes de selección. No consta microcontrolador, hub, OLED específico, motor ni alimentación elegidos.
+Modelos exactos de pantalla, placa, conector, EJECT, iluminación, difusor, fijaciones y material pendientes. Hub USB y mecanismo de expulsión por definir.
 
 ## 10. Recepción y validación del SSD
 
 Registrar marca/modelo/enlace, capacidad anunciada y detectada, controlador, interfaz, dimensiones del cuerpo, saliente del conector, masa, temperatura, rendimiento sostenido, errores y compatibilidad Bazzite. Medir con calibre y fotografiar con escala. Pruebas destructivas solo con autorización y sin datos importantes.
 
 Véanse [estado](PROJECT_STATUS.md) y [especificación](DESIGN_SPECIFICATION.md).
+
+## 11. Presupuesto electrónico orientativo
+
+OLED 6–12 €, ESP32-C3 2–4 €, LED 1–3 €, pulsador 0,50–1,50 €, cableado 1–2 €. Total 10,50–22,50 €, sin hub ni mecanismo de expulsión. Estimaciones no verificadas comercialmente.
