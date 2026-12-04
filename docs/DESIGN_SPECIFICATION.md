@@ -1,0 +1,43 @@
+# Game Modules — Especificación de diseño
+
+**Revisión documental:** 0.2 · 2026-12-04. No es plano de fabricación.
+
+## Referencia estética prioritaria
+El primer diseño conceptual aprobado es la referencia maestra. No simplificar el exterior ni cambiar su tamaño sin consultar al usuario. Imagen: [rcs-concept-v0.1.jpg](../assets/concept/rcs-concept-v0.1.jpg). El usuario confirma la incorporación de la imagen y del SCAD a las fuentes del proyecto; queda pendiente el cotejo visual detallado.
+
+Rasgos recuperados de las conversaciones: laterales inclinados, gris metalizado, frontal escalonado, logotipo circular Steam (derechos comerciales pendientes), iluminación azul perimetral inferior, pantalla frontal integrada y pulsador rectangular EJECT. No se han recuperado ángulos, radios ni códigos de color definitivos.
+
+## Dimensiones (mm)
+| Elemento | Propuesta inicial | SCAD v0.1 | Definitivo |
+|---|---|---|---|
+| Base ancho × fondo × alto | 180 × 126 × 56 | 160 × 110 × 55 | Pendiente |
+| Cartucho | 84 × 58 × 16 | No modelado completo | Pendiente |
+| Ranura | No recuperada | cart_w=104, cart_d=18 | Pendiente |
+| Pared | No recuperada | 2,4 | Pendiente |
+| Holgura | No recuperada | 0,6 por lado | Pendiente |
+| Desplazamiento ranura | No recuperado | slot_y=12 | Pendiente |
+
+W/D/H no garantizan la envolvente total por elementos salientes. La ranura no equivale al cartucho completo. No se ha demostrado la escala exacta del JPG. No adoptar la reducción automáticamente.
+
+## CAD
+RCS_base_v01.scad: superior, inferior, frontal, difusor y bandeja; opción conjunto. Perfiles poligonales y hull(). Pantalla, pulsador y símbolo circular simulados. Colores de visualización: superior #a6a8ad, inferior #24262b, difusor #00aaff, frontal #565a60. El difusor tiene un recorte; comprobar continuidad visual. No renderizado ni validado para imprimir en esta revisión.
+
+## Requisitos
+- Formato exterior común e interior adaptable.
+- Base personalizada con conexión, guiado y expulsión, sin ordenador independiente.
+- OpenSCAD paramétrico y STL para Anycubic Kobra X.
+- Bazzite/Linux, detección, cartridge.json, perfil y retorno al menú.
+- Expulsión segura; implementación pendiente.
+
+## Propuestas pendientes
+Guías que absorban esfuerzos, bandeja intercambiable, muestras de ajuste, definición de EJECT, fijaciones, tolerancias, ventilación, cableado y orientación de impresión tras medir hardware. Comparar vistas frontal, lateral, superior e isométrica con el JPG.
+
+## Liberación de STL (criterios propuestos)
+- [ ] Comparación estética aprobada.
+- [ ] Envolvente y cartucho confirmados.
+- [ ] Hardware medido.
+- [ ] Ensamble, inserción, extracción y acceso probados.
+- [ ] Geometría cerrada, STL y laminado comprobados.
+- [ ] Prueba física y Bazzite documentados.
+
+Véanse [estado](PROJECT_STATUS.md) y [hardware](HARDWARE.md).
