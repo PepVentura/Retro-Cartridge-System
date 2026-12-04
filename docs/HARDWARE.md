@@ -98,3 +98,7 @@ Véanse [estado](PROJECT_STATUS.md) y [especificación](DESIGN_SPECIFICATION.md)
 ## 11. Presupuesto electrónico orientativo
 
 OLED 6–12 €, ESP32-C3 2–4 €, LED 1–3 €, pulsador 0,50–1,50 €, cableado 1–2 €. Total 10,50–22,50 €, sin hub ni mecanismo de expulsión. Estimaciones no verificadas comercialmente.
+
+## 12. OLED seleccionada (D12, 2026-12-04)
+
+OLED azul 2,23 pulgadas, 128 × 32, SSD1305, SPI de fábrica, nivel de trabajo indicado 3,3 V. Pinout observado: GND, VCC, CLK, DIN, RES, D/C, CS. Precio anunciado 7,79 € + 4,15 € envío = 11,94 €. Compra no confirmada. Fuente: capturas y plano aportados por el usuario; [búsqueda AliExpress](https://es.aliexpress.com/w/wholesale-OLED-2.23-128x32-Blue-SSD1305-Module.html), no ficha individual. Propuesta GPIO: CLK 4, DIN 6, RES 3, D/C 5, CS 7; LED 0 mediante etapa de potencia adecuada, EJECT 1. Verificar placa ESP32-C3, alimentación, corriente y pinout antes de conectar.
