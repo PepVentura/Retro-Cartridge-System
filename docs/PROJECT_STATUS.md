@@ -63,3 +63,7 @@ Ningún juego se considera validado.
 ## Control documental
 ChatGPT prepara cambios en ramas y solicitudes de cambios; el usuario valida antes de integrar. Registrar fecha, fuente y aprobación. No modificar decisiones aprobadas sin consulta.
 Licencias declaradas: MIT software, CERN-OHL-S-2.0 hardware, CC BY 4.0 documentación, LICENSE-MEDIA.md imágenes. No conceden derechos sobre marcas ni juegos de terceros.
+
+## Decisión D12 — 2026-12-04
+
+Usuario aprueba OLED azul SSD1305 2,23 pulgadas 128 × 32 y uso SPI de fábrica. Selección confirmada; compra, medidas físicas y validación eléctrica pendientes. GPIO y soporte M2 provisionales. Véanse hardware y especificación.
