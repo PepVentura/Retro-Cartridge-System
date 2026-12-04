@@ -67,3 +67,7 @@ En v0.1 estos componentes son módulos arquitectónicos propuestos. No se incluy
 Arquitectura aprobada: Bazzite conserva la autoridad sobre almacenamiento, lanzamiento y desmontaje. Un servicio Python enviará estados y título validado del manifiesto al ESP32-C3 por USB serie; el firmware controlará OLED y LED y notificará pulsaciones EJECT. El SSD tendrá conexión USB independiente al anfitrión (hub opcional por evaluar).
 
 Propuesta de protocolo versionado: mensajes JSON delimitados por salto de línea, estados ABSENT, DETECTED, VALIDATING, READY, LOADING, RUNNING, EJECTING, SAFE_TO_REMOVE y ERROR; evento EJECT_REQUEST desde la base. SAFE_TO_REMOVE solo tras confirmación del anfitrión de cierre de procesos, sincronización y desmontaje correcto. Ante fallo o pérdida de comunicación, no autorizar extracción ni liberar un eventual bloqueo. No confundir petición EJECT con permiso de retirada. Mecanismo físico, permisos Linux, identificación estable del puerto serie, reconexión, temporización y protocolo final pendientes de pruebas. No se ha implementado firmware ni servicio.
+
+## 8. Pantalla seleccionada
+
+D12: SSD1305 128 × 32 por SPI de fábrica. U8g2 propuesta; verificar variante del controlador y orientación. Ajustar o desplazar títulos largos según ancho real de fuente. Firmware y pruebas pendientes.
