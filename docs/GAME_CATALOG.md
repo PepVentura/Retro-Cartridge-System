@@ -35,3 +35,15 @@ Antes de aprobar un cartucho se debe registrar:
 - **No compatible:** se ha probado y existe un impedimento documentado.
 
 No se asignan tamaños ni compatibilidad Linux/Proton sin inspeccionar y probar los paquetes reales.
+
+## Guías oficiales del proyecto para preparar ports PC
+
+Referencia documental proporcionada por el usuario: [Retro-Cartridge-Guides](https://github.com/PepVentura/Retro-Cartridge-Guides), revisada el 2026-12-04. **Los juegos se usan como ports/recompilaciones para PC; no se plantean emuladores para estas entradas.** La plataforma original es únicamente metadato histórico.
+
+| Cartucho | Proyecto documentado | Ejecución en Bazzite | Datos requeridos y preparación |
+|---|---|---|---|
+| RCS-002 Aladdin | [aladdinsvhc / NativeSHVC](https://github.com/PepVentura/Retro-Cartridge-Guides/blob/main/docs/aladdin-remastered-bazzite.md) | Binario nativo `aladdin` | `cart.dat` junto al binario; compilación nativa descrita en guía |
+| RCS-003 Kirby 64 | [Kirby64Recomp](https://github.com/PepVentura/Retro-Cartridge-Guides/blob/main/docs/kirby64-recompiled-bazzite.md) | Binario nativo `Kirby64Recompiled` | `NK4E.z64` junto al ejecutable; recompilación estática |
+| RCS-004 Kirby Forgotten Land | [Inhale](https://github.com/PepVentura/Retro-Cartridge-Guides/blob/main/docs/inhale-kirby-forgotten-land-bazzite.md) | AppImage Linux con Vulkan | Preparación previa desde `.nup` o `exefs/` y `aoc/`; los datos resultantes pueden residir en `~/Games/Inhale`, por lo que la portabilidad desde cartucho requiere estudio |
+
+Para RCS-001 Pokopia no hay guía en este repositorio al momento de la revisión. Tampoco consta prueba de ejecución real de ninguno de estos tres ports sobre el UM790 desde Game Modules. No distribuir ROMs, datos comerciales ni claves.
