@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "cartridge_id": "RCS-002",
+  "title": "Kirby 64",
+  "platform": "N64",
+  "volume_label": "CART_KIRBY64",
+  "storage_class": "unverified",
+  "execution": {
+    "type": "native",
+    "entrypoint": "Kirby64Recompiled"
+  },
+  "status": "experimental"
+}
