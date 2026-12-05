@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "cartridge_id": "RCS-004",
+  "title": "Pokémon Pokopia",
+  "platform": "Switch 2",
+  "volume_label": "CART_POKOPIA",
+  "storage_class": "unverified",
+  "execution": {
+    "type": "pending",
+    "entrypoint": null
+  },
+  "status": "experimental"
+}

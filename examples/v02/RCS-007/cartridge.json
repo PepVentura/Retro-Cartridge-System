@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "cartridge_id": "RCS-007",
+  "title": "Spyro the Dragon",
+  "platform": "PS1",
+  "volume_label": "CART_SPYRO",
+  "storage_class": "unverified",
+  "execution": {
+    "type": "appimage",
+    "entrypoint": "juegos-nativos/openpete/OpenPete.AppImage"
+  },
+  "status": "experimental"
+}

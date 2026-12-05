@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "cartridge_id": "RCS-003",
+  "title": "Kirby and the Forgotten Land",
+  "platform": "Switch 2",
+  "volume_label": "CART_INHALE",
+  "storage_class": "unverified",
+  "execution": {
+    "type": "appimage",
+    "entrypoint": "Inhale-x86_64.AppImage"
+  },
+  "status": "experimental"
+}

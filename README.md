@@ -85,3 +85,7 @@ Las licencias anteriores solo cubren el material original de RCS que
 corresponda a cada categoría. No conceden derechos sobre juegos, carátulas,
 personajes, logotipos, marcas ni otros contenidos de terceros. Consulta
 [LICENSE-MEDIA](LICENSE-MEDIA.md) antes de reutilizar recursos visuales.
+
+## Software v0.2 experimental
+
+Ocho IDs sincronizados con las fichas de Guides. Nuevo esquema 2, perfiles locales y comprobación estructural; lanzamiento manual explícito de cuatro ports nativos. Los otros cuatro permanecen bloqueados por requisitos pendientes. Las partidas se documentan sin migración ni redirección. No se modifica CAD ni firmware. Véase [guía v0.2](software/V02.md). Pruebas reales pendientes.

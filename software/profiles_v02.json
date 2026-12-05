@@ -1,0 +1,110 @@
+{
+  "RCS-001": {
+    "title": "Aladdin Remastered",
+    "platform": "SNES",
+    "label": "CART_ALADDIN",
+    "type": "native",
+    "entrypoint": "aladdin",
+    "required": [
+      "cart.dat"
+    ],
+    "saves": "portable",
+    "guide": "aladdin-remastered-bazzite.md",
+    "launch_enabled": true,
+    "pending": null
+  },
+  "RCS-002": {
+    "title": "Kirby 64",
+    "platform": "N64",
+    "label": "CART_KIRBY64",
+    "type": "native",
+    "entrypoint": "Kirby64Recompiled",
+    "required": [
+      "NK4E.z64"
+    ],
+    "saves": "portable",
+    "guide": "kirby64-recompiled-bazzite.md",
+    "launch_enabled": true,
+    "pending": null
+  },
+  "RCS-003": {
+    "title": "Kirby and the Forgotten Land",
+    "platform": "Switch 2",
+    "label": "CART_INHALE",
+    "type": "appimage",
+    "entrypoint": "Inhale-x86_64.AppImage",
+    "required": [],
+    "saves": "host",
+    "guide": "inhale-kirby-forgotten-land-bazzite.md",
+    "launch_enabled": false,
+    "pending": "Confirmar datos preparados y runtime real"
+  },
+  "RCS-004": {
+    "title": "Pokémon Pokopia",
+    "platform": "Switch 2",
+    "label": "CART_POKOPIA",
+    "type": "pending",
+    "entrypoint": null,
+    "required": [],
+    "saves": "unknown",
+    "guide": "pokopia-recomp-bazzite.md",
+    "launch_enabled": false,
+    "pending": "Confirmar datos preparados y runtime real"
+  },
+  "RCS-005": {
+    "title": "Return to Castle Wolfenstein",
+    "platform": "PC",
+    "label": "CART_RTCW",
+    "type": "native",
+    "entrypoint": "iowolfsp.x86_64",
+    "required": [
+      "main/pak0.pk3",
+      "main/sp_pak1.pk3",
+      "main/sp_pak2.pk3",
+      "main/sp_pak3.pk3"
+    ],
+    "saves": "host",
+    "guide": "gu_a_rtcw_iortcw_en_bazzite.md",
+    "launch_enabled": true,
+    "pending": null
+  },
+  "RCS-006": {
+    "title": "Mario Kart 64",
+    "platform": "N64",
+    "label": "CART_MK64",
+    "type": "native",
+    "entrypoint": "juegos-nativos/spaghettikart/SpaghettiKart",
+    "required": [
+      "mk64.o2r",
+      "spaghetti.otr"
+    ],
+    "saves": "portable",
+    "guide": "mario-kart-64-bazzite.md",
+    "launch_enabled": true,
+    "pending": null
+  },
+  "RCS-007": {
+    "title": "Spyro the Dragon",
+    "platform": "PS1",
+    "label": "CART_SPYRO",
+    "type": "appimage",
+    "entrypoint": "juegos-nativos/openpete/OpenPete.AppImage",
+    "required": [],
+    "saves": "portable",
+    "guide": "spyro-the-dragon-bazzite.md",
+    "launch_enabled": false,
+    "pending": "Confirmar datos preparados y runtime real"
+  },
+  "RCS-008": {
+    "title": "Crash Bandicoot: The Wrath of Cortex",
+    "platform": "PS2",
+    "label": "CART_CRASH_WOC",
+    "type": "native",
+    "entrypoint": "crash-woc-nuworld/NuWorld",
+    "required": [],
+    "saves": "host",
+    "guide": "RCS-008-crash-woc-nuworld.md",
+    "launch_enabled": false,
+    "pending": "Confirmar datos preparados y runtime real"
+  }
+}
