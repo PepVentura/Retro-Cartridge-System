@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "cartridge_id": "RCS-005",
+  "title": "Return to Castle Wolfenstein",
+  "platform": "PC",
+  "volume_label": "CART_RTCW",
+  "storage_class": "unverified",
+  "execution": {
+    "type": "native",
+    "entrypoint": "iowolfsp.x86_64"
+  },
+  "status": "experimental"
+}
