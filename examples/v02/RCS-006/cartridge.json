@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "cartridge_id": "RCS-006",
+  "title": "Mario Kart 64",
+  "platform": "N64",
+  "volume_label": "CART_MK64",
+  "storage_class": "unverified",
+  "execution": {
+    "type": "native",
+    "entrypoint": "juegos-nativos/spaghettikart/SpaghettiKart"
+  },
+  "status": "experimental"
+}
