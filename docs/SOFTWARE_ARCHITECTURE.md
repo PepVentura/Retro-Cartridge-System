@@ -79,3 +79,7 @@ Prototipo Python de validación de manifiestos, enumeración de volúmenes monta
 ## Fuente técnica de los ejecutables
 
 El repositorio [Retro-Cartridge-Guides](https://github.com/PepVentura/Retro-Cartridge-Guides) documenta la preparación de ports nativos/recompilados para Bazzite. El lanzador RCS no debe inferir el runtime de la consola original: toma el tipo de ejecutable, sus archivos de datos y el directorio de trabajo de cada guía y los verifica sobre el cartucho real. Para Aladdin y Kirby64: ejecutables Linux nativos con `cart.dat` y `NK4E.z64` respectivamente. Para Inhale: AppImage y datos que pueden prepararse en una ruta del usuario, aún por estudiar su portabilidad. No añadir emuladores a estas rutas. El prototipo `software/rcs.py` todavía no ejecuta juegos.
+
+## Software v0.2 experimental
+
+Ocho IDs sincronizados con las fichas de Guides. Nuevo esquema 2, perfiles locales y comprobación estructural; lanzamiento manual explícito de cuatro ports nativos. Los otros cuatro permanecen bloqueados por requisitos pendientes. Las partidas se documentan sin migración ni redirección. No se modifica CAD ni firmware. Véase [guía v0.2](../software/V02.md). Pruebas reales pendientes.
