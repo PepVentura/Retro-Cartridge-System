@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "cartridge_id": "RCS-008",
+  "title": "Crash Bandicoot: The Wrath of Cortex",
+  "platform": "PS2",
+  "volume_label": "CART_CRASH_WOC",
+  "storage_class": "unverified",
+  "execution": {
+    "type": "native",
+    "entrypoint": "crash-woc-nuworld/NuWorld"
+  },
+  "status": "experimental"
+}
