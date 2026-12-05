@@ -75,3 +75,7 @@ Prototipo Python de validación de manifiestos, enumeración de volúmenes monta
 ## Nueva fuente documental: Retro-Cartridge-Guides
 
 Enlace aportado por el usuario el 2026-12-04: https://github.com/PepVentura/Retro-Cartridge-Guides. README y tres guías revisados. Confirman la intención de ejecutar ports PC, no emuladores convencionales, para Aladdin, Kirby 64 e Inhale/Kirby Forgotten Land. Detalles por entrada en [GAME_CATALOG.md](GAME_CATALOG.md). El repositorio de guías no incluye Pokopia. RCS todavía no ha validado la ejecución de esos ports en el UM790 ni en cartuchos reales.
+
+## Software v0.2 experimental
+
+Ocho IDs sincronizados con las fichas de Guides. Nuevo esquema 2, perfiles locales y comprobación estructural; lanzamiento manual explícito de cuatro ports nativos. Los otros cuatro permanecen bloqueados por requisitos pendientes. Las partidas se documentan sin migración ni redirección. No se modifica CAD ni firmware. Véase [guía v0.2](../software/V02.md). Pruebas reales pendientes.
