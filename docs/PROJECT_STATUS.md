@@ -1,8 +1,8 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.3 · 2026-12-04
+**Revisión documental:** 0.4 · 2026-12-06
 **Nombre histórico:** Retro Cartridge System (RCS).
-**Fase:** concepto y maqueta volumétrica; sin validación física.
+**Fase:** prototipo software validado con RCS-006; mecánica pendiente.
 
 ## Fuentes y alcance
 - S1: conversación «Diseño De Cartuchos Retro», antecedentes del 3–4 de diciembre de 2026.
@@ -18,7 +18,7 @@ La recuperación de conversaciones es parcial. Los precios son históricos.
 | ID | Decisión | Estado |
 |---|---|---|
 | D01 | Cartuchos físicos con base personalizada | Confirmada |
-| D02 | Bazzite/Linux | Requisito confirmado, no validado |
+| D02 | Bazzite/Linux | Validado con RCS-006 |
 | D03 | SSD y coste contenido sin sacrificar fiabilidad | Confirmada |
 | D04 | Kingston DataTraveler Exodia M 64 GB para juegos pequeños | Antecedente; alcance pendiente de reconciliar con D03 |
 | D05 | Conservar estética y tamaño exterior del primer concepto | Confirmada |
@@ -37,19 +37,15 @@ D04 no autoriza sustituir el SSD actual por un pendrive.
 - Cartucho: formato común; dimensiones pendientes.
 - SSD: opción de 32,19 € seleccionada, llegada prevista 2026-12-05; modelo y capacidad pendientes.
 - Electrónica: arquitectura aprobada D11; componentes exactos y pruebas pendientes.
-- Software: arquitectura inicial, sin lanzador validado.
+- Software: v0.2.1 validada con RCS-006.
 - STL: no hay finales validados.
 
 ## Discrepancias
 Propuesta inicial: base 180 × 126 × 56 mm, cartucho 84 × 58 × 16 mm. No consta aprobación explícita de las cifras. SCAD v0.1: base 160 × 110 × 55 mm, ranura parametrizada para 104 × 18 mm. No adoptar la reducción automáticamente.
 
 ## Arquitectura y catálogo
-Periférico USB sin ordenador independiente; el anfitrión detecta la unidad, valida cartridge.json, aplica perfil y retorna al menú de Virtual Steam Machine. No demostrado todavía.
-- RCS-001 Pokopia (port del usuario).
-- RCS-002 Disney's Aladdin (1993), SNES.
-- RCS-003 Kirby 64, Nintendo 64.
-- RCS-004 Kirby and the Forgotten Land (port del usuario).
-Ningún juego se considera validado.
+Periférico USB sin ordenador independiente; el anfitrión detecta la unidad, valida cartridge.json, aplica perfil y retorna al menú de Virtual Steam Machine. Detección y lanzamiento manual demostrados; retorno a Steam pendiente.
+Catálogo vigente: [GAME_CATALOG.md](GAME_CATALOG.md). RCS-006 validado; los demás pendientes.
 
 ## Próximos pasos propuestos
 - [ ] Cotejar imagen original y maqueta.
@@ -79,3 +75,11 @@ Enlace aportado por el usuario el 2026-12-04: https://github.com/PepVentura/Retr
 ## Software v0.2 experimental
 
 Ocho IDs sincronizados con las fichas de Guides. Nuevo esquema 2, perfiles locales y comprobación estructural; lanzamiento manual explícito de cuatro ports nativos. Los otros cuatro permanecen bloqueados por requisitos pendientes. Las partidas se documentan sin migración ni redirección. No se modifica CAD ni firmware. Véase [guía v0.2](../software/V02.md). Pruebas reales pendientes.
+
+## Validación física v0.2.1 — 2026-12-06
+
+Usuario confirma 13/13 pruebas, READY, RUNNING y RETURNED 0 con SpaghettiKart 1.0.0 y mod HD. USB provisional ext4 CART_MK64 de 7,5 GiB. Prueba de persistencia 8/8: nuevo trofeo, cambio de huella de default.sav, cierre, desmontaje, reinserción y recuperación del trofeo. No demuestra portabilidad entre equipos ni valida SSD definitivo.
+
+## v0.3 experimental
+
+Monitor de volúmenes USB montados, validación automática y lanzamiento explícito por slot. Pruebas pendientes. Véase [V03](../software/V03.md). Sin cambios mecánicos ni electrónicos.
