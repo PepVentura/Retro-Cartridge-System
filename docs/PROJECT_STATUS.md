@@ -95,3 +95,6 @@ Usuario aprueba desarrollar lanzamiento automático autorizado. Prototipo con au
 ## v0.3.2 — Steam Integration
 
 Servicio systemd validado en Gaming Mode: montaje, detección, autorización y audio correctos; lanzamiento directo sin imagen. Registro de SIGBUS tras desaparición del montaje. Usuario confirma ejecución visible mediante acceso directo Steam y aprueba preparar PR. Propuesta experimental: un acceso directo local reutilizable, solicitud y seguimiento del hijo, sin expulsión automática. Véase [V032](../software/V032.md). Pruebas nuevas pendientes.
+
+### Hotfix v0.3.2.1 (propuesto)
+Diagnóstico físico: target Gamescope inactivo en ambos modos; servicio Gamescope Plus activo y variables gamescope en Gaming Mode. Corrección del detector, instalador y selección explícita de backend. Integración Steam aún experimental; ver software/V032.md. No se declara validación funcional ni expulsión segura.
