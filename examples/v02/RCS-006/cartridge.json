@@ -6,8 +6,8 @@
   "volume_label": "CART_MK64",
   "storage_class": "unverified",
   "execution": {
-    "type": "native",
-    "entrypoint": "juegos-nativos/spaghettikart/SpaghettiKart"
+    "type": "appimage",
+    "entrypoint": "juegos-nativos/spaghettikart/spaghettiappimage"
   },
   "status": "experimental"
 }
