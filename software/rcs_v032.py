@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from rcs_v03 import snapshot, changes, validate
 from rcs_v02 import inspect
 from steam_launcher import gaming_mode, SteamJob, RUNTIME
+from safe_eject import pending, locked
 
 CONFIG = Path(os.environ.get("XDG_CONFIG_HOME", Path.home()/".config"))/"rcs"
 STATE = Path(os.environ.get("XDG_STATE_HOME", Path.home()/".local/state"))/"rcs"
@@ -97,6 +98,17 @@ def monitor(a):
     if not a.background:
         threading.Thread(target=reader, daemon=True).start()
     emit("MONITORING", auto=a.auto, launch_mode=a.launch_mode)
+    RUNTIME.mkdir(mode=0o700, exist_ok=True)
+    if (RUNTIME / "request.json").exists():
+        try:
+            with locked(RUNTIME / "runner.lock"):
+                recovered = pending()
+                if recovered:
+                    emit("RECOVERED_RETURNED", code=recovered[2])
+                    recovered[0].unlink()
+                    recovered[1].unlink()
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            emit("RECOVERY_BLOCKED", detail=str(e))
     def launch(k, automatic):
         nonlocal child, active
         try:
