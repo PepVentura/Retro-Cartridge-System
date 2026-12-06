@@ -28,3 +28,10 @@ JSON UTF-8 delimitado por LF, 115200, v=1. Host: type STATE, state, title, simul
 
 ## Límites
 No hay lanzamiento Steam/Proton, monitor continuo, desmontaje real, retorno al menú, gestión de procesos ni bloqueo físico. Los tipos native/proton son propuestas de validación estructural, no perfiles ejecutables. No se ha compilado firmware ni probado Bazzite o hardware. No modificar CAD. Hub Elebase 60 cm y ESP32-C3 con expansión candidatos para pruebas; medidas y alimentación pendientes.
+
+
+## v0.5.2 — Pokopia Integration
+
+RCS-004: Recompia 0.16.0, ext4, CART_POKOPIA. Ejecutable nativo `PokopiaRecomp-0.16.0/pkp`, directorio de trabajo su carpeta, biblioteca obligatoria `libpkp_rt.so`. No requiere Proton para el lanzamiento directo probado. El usuario confirmó imagen, audio, mando, cierre con código 0, recuperación y persistencia tras desmontaje y reinserción; ldd sin dependencias ausentes. Detección, retirada y reinserción confirmadas con el perfil anterior PENDING. La ubicación efectiva de escritura de save/ aún requiere comprobación por hashes o fechas; portable describe la persistencia observada en el mismo equipo, no entre equipos.
+
+Tras actualizar, detener el monitor, sustituir el manifiesto antiguo por el ejemplo RCS-004 (guardar copia fuera del cartucho), ejecutar check con rcs_v02.py y autorizar explícitamente mediante rcs_v031.py authorize --root RUTA --trust-cartridge. Probar reinserción en KDE y Gaming Mode con rcs_v032.py. READY solo valida estructura; no garantiza todos los datos del juego. No se modifica la expulsión segura ni se da por validada su coexistencia con SteamMachine. No se incluyen binarios comerciales. Las actualizaciones de versión del juego requieren revisar el perfil.
