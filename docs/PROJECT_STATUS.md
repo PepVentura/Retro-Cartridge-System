@@ -1,6 +1,6 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.4 · 2026-12-06
+**Revisión documental:** 0.5 · 2026-12-06
 **Nombre histórico:** Retro Cartridge System (RCS).
 **Fase:** prototipo software validado con RCS-006; mecánica pendiente.
 
@@ -37,7 +37,7 @@ D04 no autoriza sustituir el SSD actual por un pendrive.
 - Cartucho: formato común; dimensiones pendientes.
 - SSD: opción de 32,19 € seleccionada, llegada prevista 2026-12-05; modelo y capacidad pendientes.
 - Electrónica: arquitectura aprobada D11; componentes exactos y pruebas pendientes.
-- Software: v0.2.1 validada con RCS-006.
+- Software: v0.3.1 validada en KDE con RCS-006; v0.3.2 experimental.
 - STL: no hay finales validados.
 
 ## Discrepancias
@@ -90,4 +90,8 @@ RCS-006: usuario confirma detección, retirada, reinserción con nuevo slot, rec
 
 ## v0.3.1
 
-Usuario aprueba desarrollar lanzamiento automático autorizado. Prototipo con autorización local revocable, registro y autoinicio KDE opcional. Véase [V031](../software/V031.md). Pendiente de pruebas. Sin cambios hardware.
+Usuario aprueba desarrollar lanzamiento automático autorizado. Prototipo con autorización local revocable, registro y autoinicio KDE opcional. Véase [V031](../software/V031.md). Validado en KDE: 18/18 pruebas unitarias y 11/11 comprobaciones funcionales comunicadas. Sin cambios hardware.
+
+## v0.3.2 — Steam Integration
+
+Servicio systemd validado en Gaming Mode: montaje, detección, autorización y audio correctos; lanzamiento directo sin imagen. Registro de SIGBUS tras desaparición del montaje. Usuario confirma ejecución visible mediante acceso directo Steam y aprueba preparar PR. Propuesta experimental: un acceso directo local reutilizable, solicitud y seguimiento del hijo, sin expulsión automática. Véase [V032](../software/V032.md). Pruebas nuevas pendientes.
