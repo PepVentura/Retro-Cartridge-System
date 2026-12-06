@@ -86,6 +86,7 @@ def run_request():
         if status.exists():
             raise ValueError("Solicitud ya procesada")
         code = 1
+        child = None
         try:
             key = tuple(request["key"])
             root = snapshot()[key]
@@ -96,7 +97,9 @@ def run_request():
             write(status, {"state": "RUNNING"})
             code = child.wait()
         finally:
-            write(status, {"state": "RETURNED", "code": code})
+            # Una interrupción del wrapper no demuestra que el hijo terminó.
+            if child is None or child.poll() is not None:
+                write(status, {"state": "RETURNED", "code": child.returncode if child is not None else code})
         return code
 
 if __name__ == "__main__":

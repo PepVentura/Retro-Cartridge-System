@@ -1,6 +1,6 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.5 · 2026-12-06
+**Revisión documental:** 0.6 · 2026-12-06
 **Nombre histórico:** Retro Cartridge System (RCS).
 **Fase:** prototipo software validado con RCS-006; mecánica pendiente.
 
@@ -37,7 +37,7 @@ D04 no autoriza sustituir el SSD actual por un pendrive.
 - Cartucho: formato común; dimensiones pendientes.
 - SSD: opción de 32,19 € seleccionada, llegada prevista 2026-12-05; modelo y capacidad pendientes.
 - Electrónica: arquitectura aprobada D11; componentes exactos y pruebas pendientes.
-- Software: v0.3.1 validada en KDE con RCS-006; v0.3.2 experimental.
+- Software: v0.3.2.1 lanzamiento Steam validado con RCS-006; v0.4 etapa 1 experimental.
 - STL: no hay finales validados.
 
 ## Discrepancias
@@ -98,3 +98,6 @@ Servicio systemd validado en Gaming Mode: montaje, detección, autorización y a
 
 ### Hotfix v0.3.2.1 (propuesto)
 Diagnóstico físico: target Gamescope inactivo en ambos modos; servicio Gamescope Plus activo y variables gamescope en Gaming Mode. Corrección del detector, instalador y selección explícita de backend. Integración Steam aún experimental; ver software/V032.md. No se declara validación funcional ni expulsión segura.
+
+## Validación v0.3.2.1 y comienzo v0.4
+Usuario confirma 24/24 pruebas, instalación, lanzamiento automático en Gaming Mode con imagen, audio y mandos, salida mediante menú Steam y segundo lanzamiento tras reinserción. Primera salida SIGSEGV -11; segunda sin RETURNED antes de cambio de sesión. Cierre limpio no confirmado. Usuario aprueba PR #11 para iniciar Safe Eject. Primera etapa: recuperación conservadora de resultado Steam y CLI de comprobación/desmontaje experimental, sin autorización física de retirada. Véase [V04](../software/V04.md). Sin cambios CAD, firmware o SteamMachine.
