@@ -34,3 +34,15 @@ class Tests(unittest.TestCase):
     def test_symlink(self):
         (self.root/"aladdin").symlink_to("/bin/sh")
         with self.assertRaises(ValueError): self.check()
+
+    def test_mario_kart_real_layout(self):
+        p=PROFILES["RCS-006"]
+        self.m=dict(schema_version=2,cartridge_id="RCS-006",title="Mario Kart 64",platform="N64",volume_label="CART_MK64",execution={"type":"appimage","entrypoint":"juegos-nativos/spaghettikart/spaghettiappimage"})
+        exe=self.root/self.m["execution"]["entrypoint"]
+        exe.parent.mkdir(parents=True)
+        exe.touch()
+        exe.chmod(0o755)
+        self.assertEqual(self.check()[2],["mk64.o2r"])
+        (exe.parent/"mk64.o2r").touch()
+        self.assertTrue(p["launch_enabled"])
+        self.assertEqual(self.check()[2],[])
