@@ -12,20 +12,18 @@ if [[ -e "${XDG_RUNTIME_DIR:?}/rcs-steam/request.json" ]]; then
 fi
 load_state=$(systemctl --user show -p LoadState --value rcs-monitor.service)
 if [[ "$load_state" != "not-found" && -n "$load_state" ]]; then
-    systemctl --user stop rcs-monitor.service
+    systemctl --user disable --now rcs-monitor.service
 fi
 mkdir -p ~/.config/systemd/user
 unit=~/.config/systemd/user/rcs-monitor.service
-if [[ -e "$unit" ]]; then cp -n "$unit" "$unit.pre-v032"; fi
+if [[ -e "$unit" ]]; then cp -n "$unit" "$unit.pre-v053"; fi
 if [[ -e ~/.config/autostart/rcs-monitor.desktop ]]; then
     mv -n ~/.config/autostart/rcs-monitor.desktop ~/.config/autostart/rcs-monitor.desktop.pre-v032
 fi
 systemctl --user stop 'app-rcs\x2dmonitor@autostart.service' 2>/dev/null || true
 cat > "$unit" <<EOF
 [Unit]
-Description=Retro Cartridge System Monitor v0.3.2.1
-After=graphical-session.target
-PartOf=graphical-session.target
+Description=Retro Cartridge System Monitor v0.5.3
 [Service]
 Type=simple
 WorkingDirectory=$dir
@@ -33,7 +31,7 @@ ExecStart=/usr/bin/python3 "$dir/rcs_v032.py" monitor --auto --background --laun
 Restart=on-failure
 RestartSec=3
 [Install]
-WantedBy=graphical-session.target
+WantedBy=default.target
 EOF
 systemd-analyze --user verify "$unit"
 systemctl --user daemon-reload
