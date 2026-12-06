@@ -52,3 +52,6 @@ Plano aportado: PCB 74,10 × 30,81 mm (texto comercial redondeado 74 × 30), ár
 
 ## D13 — Idioma de pantalla (2026-12-06)
 Requisito confirmado: mensajes visibles en castellano, incluidos avisos y expulsión. Identificadores internos en inglés; títulos originales de juegos conservados. Propuesta de dos líneas breves, UTF-8 y fuente con tildes y ñ; verificar ajuste real en OLED 128 × 32. No cambia la estética ni el rótulo físico EJECT.
+
+## D14 — Coexistencia USB (2026-12-06)
+Requisito confirmado: Game Modules debe coexistir con SteamMachine UM790, su ESP32, lector NFC y hub existente. La expulsión debe dirigirse exclusivamente al almacenamiento del cartucho; preservar hubs, periféricos y comunicación de ambos proyectos. No modificar steammachine.service ni su firmware. Validar continuidad funcional antes y después de expulsar, también con el futuro hub de Game Modules.
