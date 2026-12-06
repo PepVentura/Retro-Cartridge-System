@@ -8,6 +8,7 @@ import uuid
 from pathlib import Path
 from rcs_v031 import CONFIG, eligible, load
 from rcs_v03 import snapshot, validate
+from session_identity import identity
 
 RUNTIME = Path(os.environ.get("XDG_RUNTIME_DIR", "/nonexistent")) / "rcs-steam"
 
@@ -94,7 +95,8 @@ def run_request():
             if state != "READY" or not eligible(key, root, load()):
                 raise ValueError("Cartucho no autorizado o no preparado")
             child = subprocess.Popen([str(exe)], cwd=exe.parent, stdin=subprocess.DEVNULL)
-            write(status, {"state": "RUNNING"})
+            write(status, {"state": "RUNNING", "runner": identity(os.getpid()),
+                           "child": identity(child.pid)})
             code = child.wait()
         finally:
             # Una interrupción del wrapper no demuestra que el hijo terminó.
