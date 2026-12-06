@@ -46,3 +46,20 @@ class Tests(unittest.TestCase):
         (exe.parent/"mk64.o2r").touch()
         self.assertTrue(p["launch_enabled"])
         self.assertEqual(self.check()[2],[])
+
+    def test_pokopia_real_layout(self):
+        p=PROFILES["RCS-004"]
+        self.m=dict(schema_version=2,cartridge_id="RCS-004",title="Pokémon Pokopia",platform="Switch 2",volume_label="CART_POKOPIA",execution={"type":"native","entrypoint":"PokopiaRecomp-0.16.0/pkp"})
+        exe=self.root/self.m["execution"]["entrypoint"]
+        exe.parent.mkdir()
+        exe.touch()
+        exe.chmod(0o755)
+        self.assertEqual(self.check()[2],["libpkp_rt.so"])
+        (exe.parent/"libpkp_rt.so").touch()
+        self.assertTrue(p["launch_enabled"])
+        self.assertEqual(self.check()[2],[])
+
+    def test_pokopia_old_manifest_rejected(self):
+        p=PROFILES["RCS-004"]
+        self.m=dict(schema_version=2,cartridge_id="RCS-004",title=p["title"],platform=p["platform"],volume_label=p["label"],execution={"type":"pending","entrypoint":None})
+        with self.assertRaises(ValueError): self.check()
