@@ -61,6 +61,7 @@ def main():
     p.add_argument("--trust-cartridge", action="store_true")
     p.add_argument("--auto", action="store_true")
     p.add_argument("--background", action="store_true")
+    p.add_argument("--launch-mode", choices=["auto","steam","desktop"], default="auto")
     a = p.parse_args()
     if a.action == "list":
         print(json.dumps(load(), indent=2))
@@ -95,7 +96,7 @@ def monitor(a):
             commands.put(line.strip())
     if not a.background:
         threading.Thread(target=reader, daemon=True).start()
-    emit("MONITORING", auto=a.auto)
+    emit("MONITORING", auto=a.auto, launch_mode=a.launch_mode)
     def launch(k, automatic):
         nonlocal child, active
         try:
@@ -112,14 +113,16 @@ def monitor(a):
                 return
             if (RUNTIME / "request.json").exists():
                 raise ValueError("Solicitud Steam pendiente; no iniciar otro juego")
-            if gaming_mode():
+            use_steam = gaming_mode(a.launch_mode)
+            emit("BACKEND_SELECTED", backend="steam" if use_steam else "desktop", mode=a.launch_mode)
+            if use_steam:
                 if not eligible(k,current[k],load()):
                     raise ValueError("Steam requiere autorización local")
                 child = SteamJob(k)
                 emit("STEAM_REQUESTED",slot=slots[k],title=title)
             else:
                 child = subprocess.Popen([str(exe)],cwd=exe.parent,stdin=subprocess.DEVNULL)
-                emit("RUNNING",slot=slots[k],title=title,automatic=automatic)
+                emit("RUNNING",slot=slots[k],title=title,automatic=automatic,backend="desktop")
             active = k
         except (OSError,ValueError,TypeError,subprocess.SubprocessError) as e:
             emit("ERROR",detail=str(e))
