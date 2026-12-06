@@ -43,13 +43,15 @@
     "title": "Pokémon Pokopia",
     "platform": "Switch 2",
     "label": "CART_POKOPIA",
-    "type": "pending",
-    "entrypoint": null,
-    "required": [],
-    "saves": "unknown",
+    "type": "native",
+    "entrypoint": "PokopiaRecomp-0.16.0/pkp",
+    "required": [
+      "libpkp_rt.so"
+    ],
+    "saves": "portable",
     "guide": "pokopia-recomp-bazzite.md",
-    "launch_enabled": false,
-    "pending": "Confirmar datos preparados y runtime real"
+    "launch_enabled": true,
+    "pending": null
   },
   "RCS-005": {
     "title": "Return to Castle Wolfenstein",
