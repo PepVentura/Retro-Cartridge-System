@@ -5,6 +5,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 from safe_eject import locked, inventory, select_disk, check_device
@@ -67,7 +68,7 @@ def main():
     try:
         recover(a.root, a.archive)
         return 0
-    except (OSError, ValueError, KeyError, TypeError, RuntimeError) as e:
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.SubprocessError) as e:
         print(json.dumps({"state":"RECOVERY_BLOCKED","detail":str(e)}))
         return 1
 
