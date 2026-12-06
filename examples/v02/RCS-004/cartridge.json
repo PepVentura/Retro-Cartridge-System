@@ -6,8 +6,8 @@
   "volume_label": "CART_POKOPIA",
   "storage_class": "unverified",
   "execution": {
-    "type": "pending",
-    "entrypoint": null
+    "type": "native",
+    "entrypoint": "PokopiaRecomp-0.16.0/pkp"
   },
   "status": "experimental"
 }
