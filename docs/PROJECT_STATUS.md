@@ -1,6 +1,6 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.6 · 2026-12-06
+**Revisión documental:** 0.7 · 2026-12-06
 **Nombre histórico:** Retro Cartridge System (RCS).
 **Fase:** prototipo software validado con RCS-006; mecánica pendiente.
 
@@ -101,3 +101,6 @@ Diagnóstico físico: target Gamescope inactivo en ambos modos; servicio Gamesco
 
 ## Validación v0.3.2.1 y comienzo v0.4
 Usuario confirma 24/24 pruebas, instalación, lanzamiento automático en Gaming Mode con imagen, audio y mandos, salida mediante menú Steam y segundo lanzamiento tras reinserción. Primera salida SIGSEGV -11; segunda sin RETURNED antes de cambio de sesión. Cierre limpio no confirmado. Usuario aprueba PR #11 para iniciar Safe Eject. Primera etapa: recuperación conservadora de resultado Steam y CLI de comprobación/desmontaje experimental, sin autorización física de retirada. Véase [V04](../software/V04.md). Sin cambios CAD, firmware o SteamMachine.
+
+## v0.4.1 Session Recovery (experimental)
+Usuario comunica 29/29 pruebas v0.4 y bloqueo correcto de desmontaje. Solicitud residual RUNNING sin PID; runner libre, pgrep sin coincidencias y fuser solo kernel mount. Usuario aprueba PR #12. Registro de identidad Linux de procesos y diagnóstico/archivo explícito de sesión interrumpida, sin borrar solicitud ni autorizar extracción. Recuperación completa y pruebas nuevas pendientes. Véase V04. Sin cambios hardware.
