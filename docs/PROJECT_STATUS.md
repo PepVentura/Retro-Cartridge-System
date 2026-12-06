@@ -83,3 +83,11 @@ Usuario confirma 13/13 pruebas, READY, RUNNING y RETURNED 0 con SpaghettiKart 1.
 ## v0.3 experimental
 
 Monitor de volúmenes USB montados, validación automática y lanzamiento explícito por slot. Pruebas pendientes. Véase [V03](../software/V03.md). Sin cambios mecánicos ni electrónicos.
+
+## Validación funcional v0.3 — 2026-12-06
+
+RCS-006: usuario confirma detección, retirada, reinserción con nuevo slot, rechazo del slot anterior, lanzamiento y RETURNED 0. Nueve comprobaciones funcionales satisfactorias; 16 pruebas unitarias aún sin resultado comunicado.
+
+## v0.3.1
+
+Usuario aprueba desarrollar lanzamiento automático autorizado. Prototipo con autorización local revocable, registro y autoinicio KDE opcional. Véase [V031](../software/V031.md). Pendiente de pruebas. Sin cambios hardware.
