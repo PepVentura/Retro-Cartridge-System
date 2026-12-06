@@ -1,6 +1,6 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.8 · 2026-12-06
+**Revisión documental:** 0.9 · 2026-12-06
 **Nombre histórico:** Retro Cartridge System (RCS).
 **Fase:** prototipo software validado con RCS-006; mecánica pendiente.
 
@@ -107,3 +107,6 @@ Usuario comunica 29/29 pruebas v0.4 y bloqueo correcto de desmontaje. Solicitud 
 
 ## Validación v0.4.1 y v0.5 propuesta
 35/35 pruebas comunicadas. RCS-006: RECOVERY_REQUIRED, LEGACY_OR_INCOMPLETE, archivo INTERRUPTED_UNCONFIRMED persistente tras reinicio; EJECT_CHECKED sin código previo. CLI v0.4 sincronizó y desmontó /dev/sda1; lsblk y findmnt confirmaron ausencia de montaje. power-off manual de /dev/sda sin error; ambos nodos desaparecieron. No se ha probado SSD definitivo ni hub. Usuario aprueba PR #13 y requisito D13: pantalla en castellano. v0.5 CLI experimental integra secuencia para USB directo dedicado, monitor detenido y cierre confirmado por operador; no integra aún firmware ni cierre de juegos activos.
+
+## v0.5.1 — Compatibilidad USB experimental
+43/43 pruebas v0.5 confirmadas. Diagnóstico bloqueado por hub. RCS-006 Silicon Motion 090c:1000, ruta 1-2.1, USB 480 Mbit/s, padre VIA Labs 2109:2822; CH340 1a86:7523 en bus 005, hub Terminus 1a40:0101 con teclado y ratón en bus 007. No se confirma ubicación física de hubs ni identidad del CH340. Usuario recuerda hub para ESP y NFC y aprueba PR #14 y D14. Se permite almacenamiento dedicado tras hub, se conserva restricción de un solo disco USB y se verifica inventario de otros dispositivos antes/después. Seis pruebas nuevas pendientes. Sin cambios en SteamMachine, CAD ni firmware.
