@@ -49,3 +49,6 @@ Conservar la ventana panorámica negra empotrada con texto azul del concepto ori
 ## OLED seleccionada (D12)
 
 Plano aportado: PCB 74,10 × 30,81 mm (texto comercial redondeado 74 × 30), área activa 55,02 × 13,10 mm, separación nominal de fijaciones 69,15 × 26 mm, cuatro orificios Ø2,2 mm. Propuesta: tornillos M2, ventana 57 × 15 mm, holgura 0,5 mm. Verificar espesor, posición real del área activa, fijaciones y conectores antes de cerrar CAD. No se modifica la envolvente aprobada ni se generan STL en esta revisión.
+
+## D13 — Idioma de pantalla (2026-12-06)
+Requisito confirmado: mensajes visibles en castellano, incluidos avisos y expulsión. Identificadores internos en inglés; títulos originales de juegos conservados. Propuesta de dos líneas breves, UTF-8 y fuente con tildes y ñ; verificar ajuste real en OLED 128 × 32. No cambia la estética ni el rótulo físico EJECT.

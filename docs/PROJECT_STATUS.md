@@ -1,6 +1,6 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.7 · 2026-12-06
+**Revisión documental:** 0.8 · 2026-12-06
 **Nombre histórico:** Retro Cartridge System (RCS).
 **Fase:** prototipo software validado con RCS-006; mecánica pendiente.
 
@@ -104,3 +104,6 @@ Usuario confirma 24/24 pruebas, instalación, lanzamiento automático en Gaming 
 
 ## v0.4.1 Session Recovery (experimental)
 Usuario comunica 29/29 pruebas v0.4 y bloqueo correcto de desmontaje. Solicitud residual RUNNING sin PID; runner libre, pgrep sin coincidencias y fuser solo kernel mount. Usuario aprueba PR #12. Registro de identidad Linux de procesos y diagnóstico/archivo explícito de sesión interrumpida, sin borrar solicitud ni autorizar extracción. Recuperación completa y pruebas nuevas pendientes. Véase V04. Sin cambios hardware.
+
+## Validación v0.4.1 y v0.5 propuesta
+35/35 pruebas comunicadas. RCS-006: RECOVERY_REQUIRED, LEGACY_OR_INCOMPLETE, archivo INTERRUPTED_UNCONFIRMED persistente tras reinicio; EJECT_CHECKED sin código previo. CLI v0.4 sincronizó y desmontó /dev/sda1; lsblk y findmnt confirmaron ausencia de montaje. power-off manual de /dev/sda sin error; ambos nodos desaparecieron. No se ha probado SSD definitivo ni hub. Usuario aprueba PR #13 y requisito D13: pantalla en castellano. v0.5 CLI experimental integra secuencia para USB directo dedicado, monitor detenido y cierre confirmado por operador; no integra aún firmware ni cierre de juegos activos.
