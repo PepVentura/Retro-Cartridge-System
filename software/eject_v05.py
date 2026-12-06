@@ -1,4 +1,4 @@
-"""Expulsión experimental explícita de un USB dedicado conectado directamente."""
+"""Expulsión experimental explícita de un USB dedicado con topología USB comprobada."""
 import argparse
 import json
 import os
@@ -34,14 +34,39 @@ def usb_identity(disk):
                 if (p/"idVendor").is_file() and (p/"idProduct").is_file()), None)
     if usb is None:
         raise ValueError("Identidad USB no disponible")
-    # Rechazar hubs externos: el padre USB debe ser el root hub.
-    parent = usb.parent
-    if not parent.name.startswith("usb") or not (parent/"idVendor").is_file():
-        raise ValueError("Hub externo no validado")
+    validate_leaf(usb)
     seq = (base/"diskseq").read_text().strip()
     if not seq.isdigit():
         raise ValueError("Generación de disco desconocida")
-    return usb, seq
+    return usb, seq, usb_record(usb)
+
+def usb_record(path):
+    return tuple((path/k).read_text().strip() for k in
+                 ("idVendor","idProduct","busnum","devnum","bDeviceClass"))
+
+def validate_leaf(usb):
+    # Solo almacenamiento USB con interfaces exclusivamente de clase 08.
+    if (usb/"bDeviceClass").read_text().strip() not in ("00","08"):
+        raise ValueError("Dispositivo USB compuesto o no dedicado")
+    interfaces = list(usb.glob(usb.name+":*"))
+    if not interfaces or any((p/"bInterfaceClass").read_text().strip()!="08" for p in interfaces):
+        raise ValueError("Interfaces USB no dedicadas a almacenamiento")
+    if any((p/"idVendor").is_file() for p in usb.iterdir() if p.is_dir()):
+        raise ValueError("Dispositivo USB con dependientes")
+
+def usb_peers(target, root=Path("/sys/bus/usb/devices")):
+    peers = {}
+    for entry in root.iterdir():
+        path = entry.resolve(strict=True)
+        if path != target and (path/"idVendor").is_file():
+            peers[str(path)] = usb_record(path)
+    if not peers:
+        raise ValueError("Inventario USB no disponible")
+    return peers
+
+def verify_peers(target, expected):
+    if usb_peers(target) != expected:
+        raise ValueError("Otros dispositivos USB han cambiado")
 
 def unmounted_disk(nodes, disk, part):
     matches = [d for d in nodes if d.get("name") == disk["name"]]
@@ -93,7 +118,9 @@ def eject(root, execute=False):
         if sum(d.get("type")=="disk" and d.get("tran")=="usb" for d in nodes)!=1:
             raise ValueError("Hay otros discos USB conectados")
         physical = usb_identity(disk)
-        emit("EJECT_CHECKED", device=part["path"])
+        peers = usb_peers(physical[0])
+        emit("EJECT_CHECKED", device=part["path"], usb_path=physical[0].name,
+             usb_peers=len(peers))
         if not execute:
             return
         emit("SYNCING")
@@ -110,6 +137,7 @@ def eject(root, execute=False):
         check_device(current)
         if usb_identity(current)!=physical:
             raise ValueError("Dispositivo cambiado")
+        verify_peers(physical[0], peers)
         emit("POWERING_OFF")
         run("udisksctl","power-off","-b",disk["path"],"--no-user-interaction")
         emit("VERIFYING")
@@ -117,6 +145,9 @@ def eject(root, execute=False):
             if absent(inventory(),disk,part) and not Path(disk["path"]).exists() and not Path(part["path"]).exists():
                 time.sleep(1)
                 if absent(inventory(),disk,part) and not Path(disk["path"]).exists() and not Path(part["path"]).exists():
+                    if physical[0].exists():
+                        raise ValueError("Dispositivo USB físico aún presente")
+                    verify_peers(physical[0], peers)
                     emit("SAFE_TO_REMOVE")
                     return
             time.sleep(0.5)
