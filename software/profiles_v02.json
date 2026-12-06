@@ -72,11 +72,10 @@
     "title": "Mario Kart 64",
     "platform": "N64",
     "label": "CART_MK64",
-    "type": "native",
-    "entrypoint": "juegos-nativos/spaghettikart/SpaghettiKart",
+    "type": "appimage",
+    "entrypoint": "juegos-nativos/spaghettikart/spaghettiappimage",
     "required": [
-      "mk64.o2r",
-      "spaghetti.otr"
+      "mk64.o2r"
     ],
     "saves": "portable",
     "guide": "mario-kart-64-bazzite.md",
