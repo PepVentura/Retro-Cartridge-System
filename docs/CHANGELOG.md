@@ -16,3 +16,8 @@ Numeración independiente del software. Fuente: conversación Game Modules, prue
 
 ## Pendientes
 - CAD/STL de estas revisiones por incorporar y verificar en repositorio; base, bloqueo, electrónica y pruebas de integración pendientes. No modificar software ni firmware en esta actualización documental.
+
+## Cartucho v1.0 — 2026-12-11
+- RC1: collar USB integrado y chaflán 0,5 mm; juego axial 1 mm observado.
+- RC2: tope posterior +0,8 mm; impresión y prueba satisfactoria comunicadas por usuario. Geometría Kingston congelada; retenedor independiente eliminado.
+- Base v0.7.1: banco interior; v0.7.2: puente USB y banco de pestillo manual; v0.7.3: estudio exterior. No validados como conjunto.
