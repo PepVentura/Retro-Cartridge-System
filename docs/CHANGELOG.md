@@ -24,3 +24,6 @@ Numeración independiente del software. Fuente: conversación Game Modules, prue
 
 ## Requisito D15 — 2026-12-11
 - Aprobada futura aplicación RCS Control para recuperación segura del enclavamiento desde Bazzite, diagnóstico y mantenimiento; prever liberación mecánica de emergencia. Solo documentación, sin implementación.
+
+## Requisito D16 — 2026-12-11
+- Registrado accesorio futuro RCS Cartridge Rack modular, ampliable y transportable, confirmado por usuario. Diseño y fabricación aplazados hasta finalizar la base principal.
