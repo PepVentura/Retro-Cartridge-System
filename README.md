@@ -92,3 +92,6 @@ Ocho IDs sincronizados con las fichas de Guides. Nuevo esquema 2, perfiles local
 
 ## Hardware v0.7 — 2026-12-11
 Base aprobada de 180 × 126 × 76 mm; cartucho de 104 × 85 × 16 mm. Pokopia probado satisfactoriamente desde Kingston 64 GB. Interfaz dual USB-A/USB-C en desarrollo. Véase [registro de cambios hardware](docs/CHANGELOG.md). No es una liberación de fabricación.
+
+## Cartucho Kingston v1.0 — validado 2026-12-11
+El usuario imprimió y probó RC2 satisfactoriamente. Geometría congelada: 104 × 85 × 16 mm, soporte integrado, sin retenedor independiente. Base v0.7 aún experimental.
