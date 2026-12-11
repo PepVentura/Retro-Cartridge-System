@@ -125,3 +125,6 @@ Las decisiones siguientes prevalecen sobre las propuestas históricas anteriores
 
 ## Cartucho v1.0 — validación física 2026-12-11
 Usuario confirma encaje v0.5 con posicionador y USB-A instalado; leve rebaba en rebaje de bloqueo. RC1 integra collar USB y chaflán de 0,5 mm; juego longitudinal observado 1 mm. RC2 añade 0,8 mm al tope posterior; usuario imprime y confirma funcionamiento perfecto. Holgura objetivo 0,2 mm, no medida. Se congela geometría Kingston, sin retenedor independiente. USB-C de almacenamiento, bloqueo automático y base completa pendientes. Prototipos base v0.7.1–0.7.3 no validados físicamente.
+
+## D15 — Aplicación de mantenimiento Bazzite
+Confirmado por usuario el 11/12/2026: RCS Control permitirá solicitar desbloqueo desde PC bajo las mismas condiciones de seguridad que EJECT. Diagnóstico y calibración previstos; contemplar liberación mecánica de emergencia independiente. Implementación y pruebas pendientes, después de la fabricación de la base. Véase DESIGN_SPECIFICATION.md, D15.
