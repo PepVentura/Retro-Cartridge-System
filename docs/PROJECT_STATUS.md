@@ -122,3 +122,6 @@ Las decisiones siguientes prevalecen sobre las propuestas históricas anteriores
 - Electrónica actual: ESP32-S2 Mini, hub UGREEN CM195, SG90, OLED SSD1309 2,42 pulgadas I2C (recepción prevista 14/12), WS2812B y EJECT metálico. Sustituyen candidatos históricos donde corresponda.
 - Pendientes: pestillo mecánico sin consumo de retención, microrruptores, presupuesto USB e inrush, integración segura con Bazzite, interferencias, frontal OLED y carcasa definitiva. Objetivo de montaje 15/12, no garantía.
 - No se declara STL definitivo ni validación de la base. Numeración mecánica independiente del software.
+
+## Cartucho v1.0 — validación física 2026-12-11
+Usuario confirma encaje v0.5 con posicionador y USB-A instalado; leve rebaba en rebaje de bloqueo. RC1 integra collar USB y chaflán de 0,5 mm; juego longitudinal observado 1 mm. RC2 añade 0,8 mm al tope posterior; usuario imprime y confirma funcionamiento perfecto. Holgura objetivo 0,2 mm, no medida. Se congela geometría Kingston, sin retenedor independiente. USB-C de almacenamiento, bloqueo automático y base completa pendientes. Prototipos base v0.7.1–0.7.3 no validados físicamente.
