@@ -68,3 +68,6 @@ Prevalecen sobre las propuestas históricas de este documento.
 - Pestillo mecánico que soporte extracción sin cargar servo ni USB; SG90 solo acciona fuera de juego y tras desmontaje seguro. Propuesta de sensores de asiento, cierre y apertura. No liberar ante fallo de desmontaje.
 - OLED actual SSD1309 2,42 pulgadas I2C; frontal independiente, medidas finales pendientes. ESP32-S2 Mini sustituye candidato C3. Mensajes en castellano y coexistencia SteamMachine siguen vigentes.
 - Base definitiva, ventilación posterior, soportes y difusor pendientes de CAD y validación física. No fabricar en serie con esta revisión.
+
+## Interfaz Kingston v1.0 congelada — 2026-12-11
+104 × 85 × 16 mm, guías asimétricas, ventilación, soporte Kingston y collar USB integrados, chaflán nominal 0,5 mm, ajuste axial RC2 de 0,8 mm. Encaje con posicionador y USB-A confirmado; RC2 probado satisfactoriamente por usuario. No cambiar geometría sin aprobación. Eliminar retenedor independiente. USB-C pendiente de dispositivo real; bloqueo automático no validado.
