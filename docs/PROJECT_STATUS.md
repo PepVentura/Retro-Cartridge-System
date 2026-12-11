@@ -128,3 +128,6 @@ Usuario confirma encaje v0.5 con posicionador y USB-A instalado; leve rebaba en 
 
 ## D15 — Aplicación de mantenimiento Bazzite
 Confirmado por usuario el 11/12/2026: RCS Control permitirá solicitar desbloqueo desde PC bajo las mismas condiciones de seguridad que EJECT. Diagnóstico y calibración previstos; contemplar liberación mecánica de emergencia independiente. Implementación y pruebas pendientes, después de la fabricación de la base. Véase DESIGN_SPECIFICATION.md, D15.
+
+## D16 — Accesorio de almacenamiento y transporte
+Usuario confirma concepto modular ampliable tipo opción 2 y posibilidad de transporte. RCS Cartridge Rack queda pendiente para el final del proyecto. No se ha iniciado CAD ni fabricación; capacidad y sistema de cierre pendientes. Véase DESIGN_SPECIFICATION.md, D16.
