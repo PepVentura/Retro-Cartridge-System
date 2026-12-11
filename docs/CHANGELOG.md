@@ -21,3 +21,6 @@ Numeración independiente del software. Fuente: conversación Game Modules, prue
 - RC1: collar USB integrado y chaflán 0,5 mm; juego axial 1 mm observado.
 - RC2: tope posterior +0,8 mm; impresión y prueba satisfactoria comunicadas por usuario. Geometría Kingston congelada; retenedor independiente eliminado.
 - Base v0.7.1: banco interior; v0.7.2: puente USB y banco de pestillo manual; v0.7.3: estudio exterior. No validados como conjunto.
+
+## Requisito D15 — 2026-12-11
+- Aprobada futura aplicación RCS Control para recuperación segura del enclavamiento desde Bazzite, diagnóstico y mantenimiento; prever liberación mecánica de emergencia. Solo documentación, sin implementación.
