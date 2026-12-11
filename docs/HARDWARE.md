@@ -1,8 +1,8 @@
 # Hardware
 
-**Revisión documental 0.3 · 2026-12-04**
+**Revisión documental 0.4 · 2026-12-11**
 
-El SSD es el requisito vigente del prototipo. Las clases y referencias de pendrive descritas abajo son antecedentes, no sustituciones aprobadas.
+El prototipo actual utiliza Kingston 64 GB; SSD queda previsto para una evolución. Las secciones históricas se conservan; prevalece el inventario actualizado al final.
 
 ## 1. Concepto general
 
@@ -102,3 +102,22 @@ OLED 6–12 €, ESP32-C3 2–4 €, LED 1–3 €, pulsador 0,50–1,50 €, ca
 ## 12. OLED seleccionada (D12, 2026-12-04)
 
 OLED azul 2,23 pulgadas, 128 × 32, SSD1305, SPI de fábrica, nivel de trabajo indicado 3,3 V. Pinout observado: GND, VCC, CLK, DIN, RES, D/C, CS. Precio anunciado 7,79 € + 4,15 € envío = 11,94 €. Compra no confirmada. Fuente: capturas y plano aportados por el usuario; [búsqueda AliExpress](https://es.aliexpress.com/w/wholesale-OLED-2.23-128x32-Blue-SSD1305-Module.html), no ficha individual. Propuesta GPIO: CLK 4, DIN 6, RES 3, D/C 5, CS 7; LED 0 mediante etapa de potencia adecuada, EJECT 1. Verificar placa ESP32-C3, alimentación, corriente y pinout antes de conectar.
+
+## 13. Inventario vigente — 2026-12-11
+Medidas comunicadas por el usuario salvo indicación nominal. Precios actuales no recuperados.
+
+| Componente | Medidas / referencia | Estado |
+|---|---|---|
+| Kingston 64 GB USB-A | cuerpo 52 mm, ancho 21/24 mm, espesor 10 mm, conector 12 mm | Ajuste v0.4 y Pokopia validados |
+| Hub UGREEN CM195 P/N 15214 | 130 × 35 × 11 mm, cable 210 mm | Disponible |
+| USB-A panel JSADZKJ | ancho total 36, centros 29, profundidad 25, cuerpo 21, espesor 11 mm, M2 | Ajuste soporte validado |
+| USB-C panel AAOTOKK | ancho total 24, centros 17, profundidad 25, cuerpo 12, espesor 7 mm, M2; cable 30 cm | Ajuste soporte validado |
+| ESP32-S2 Mini | placa morada | Disponible; pinout por verificar |
+| SG90 | 4 unidades, 33 × 30 × 12 mm nominales | Disponible |
+| EJECT metálico | A18/B16/C13 mm + 5 mm terminales | Disponible |
+| WS2812B 5 V | 60 LED/m, tira 9 × 1 mm | Disponible |
+| OLED Hosyond SSD1309 | azul 2,42 pulgadas, 128 × 64, I2C, PCB nominal 72 × 43 mm | Recepción prevista 14/12; medir |
+| Pololu Mini MOSFET Slide Switch LV | variante exacta pendiente | Pedido |
+| Microrruptores de rodillo | 3 unidades, espesor 5,5 mm | Adquiridos; resto de cotas por verificar |
+
+Auxiliares adquiridos: SN74AHCT125N, 2 × 330 Ω, 3 × 10 kΩ, 2 × 100 nF, 2 × 470 µF/10 V, zócalo DIP14 y placa perforada. Verificar corriente, inrush, alimentación y control MOSFET antes de conectar. Alimentación por USB sin fuente externa prevista, no validada. Servo solo fuera de ejecución; retención mecánica sin corriente. Reservar 20 mm detrás de cada USB; agujeros nominales Ø2,6 mm pendientes de prueba.

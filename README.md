@@ -10,7 +10,7 @@
 
 RCS es un proyecto experimental que busca recuperar la experiencia de insertar un cartucho en una consola clásica, combinándola con almacenamiento USB, carcasas coleccionables y un lanzador de juegos integrado con **Virtual Steam Machine**.
 
-> **Estado del proyecto:** documentación v0.3 integrada; software v0.1 experimental. El diseño conceptual está definido, pero el hardware y el software todavía deben prototiparse y validarse.
+> **Estado del proyecto:** hardware v0.7 en desarrollo; cartucho Kingston v0.4 validado físicamente; base definitiva pendiente. El software tiene su propia numeración y validaciones.
 
 ## Objetivos
 
@@ -52,7 +52,7 @@ La inclusión en el catálogo no implica que los archivos sean nativos de Linux 
 
 1. **Bazzite/Linux como plataforma objetivo.** No se plantea Windows como sistema operativo del proyecto.
 2. **Formato exterior común.** Los cartuchos comparten carcasa y sistema de inserción; el soporte interior puede variar.
-3. **SSD para el desarrollo actual.** Priorizar coste y fiabilidad; la clasificación histórica de memorias USB queda pendiente de revisión.
+3. **Pendrive Kingston para el prototipo actual; SSD como evolución prevista.** Priorizar coste y fiabilidad.
 4. **Seguridad antes de expulsar.** No retirar una unidad mientras el juego o el sistema estén escribiendo en ella.
 5. **Compatibilidad verificada, no supuesta.** Cada juego tendrá un perfil y un estado de pruebas documentados.
 
@@ -89,3 +89,6 @@ personajes, logotipos, marcas ni otros contenidos de terceros. Consulta
 ## Software v0.2 experimental
 
 Ocho IDs sincronizados con las fichas de Guides. Nuevo esquema 2, perfiles locales y comprobación estructural; lanzamiento manual explícito de cuatro ports nativos. Los otros cuatro permanecen bloqueados por requisitos pendientes. Las partidas se documentan sin migración ni redirección. No se modifica CAD ni firmware. Véase [guía v0.2](software/V02.md). Pruebas reales pendientes.
+
+## Hardware v0.7 — 2026-12-11
+Base aprobada de 180 × 126 × 76 mm; cartucho de 104 × 85 × 16 mm. Pokopia probado satisfactoriamente desde Kingston 64 GB. Interfaz dual USB-A/USB-C en desarrollo. Véase [registro de cambios hardware](docs/CHANGELOG.md). No es una liberación de fabricación.

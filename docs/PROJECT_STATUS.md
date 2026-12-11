@@ -1,8 +1,8 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 0.9 · 2026-12-06
+**Revisión documental:** 1.0 · 2026-12-11
 **Nombre histórico:** Retro Cartridge System (RCS).
-**Fase:** prototipo software validado con RCS-006; mecánica pendiente.
+**Fase:** prototipo mecánico v0.7 en desarrollo; cartucho v0.4 validado; software con validaciones independientes.
 
 ## Fuentes y alcance
 - S1: conversación «Diseño De Cartuchos Retro», antecedentes del 3–4 de diciembre de 2026.
@@ -29,7 +29,7 @@ La recuperación de conversaciones es parcial. Los precios son históricos.
 | D10 | ChatGPT prepara y sube cambios; usuario revisa y valida antes de integrar en main | Confirmada |
 | D11 | OLED panorámica azul funcional, ESP32-C3, LED azul y EJECT de serie | Confirmada el 2026-12-04; referencias exactas pendientes |
 
-D04 no autoriza sustituir el SSD actual por un pendrive.
+Nota histórica: esta restricción fue sustituida por la decisión posterior de utilizar Kingston en el prototipo y reservar SSD para una evolución.
 
 ## Estado
 - Concepto original: referencia visual incorporada a las fuentes según el usuario.
@@ -110,3 +110,15 @@ Usuario comunica 29/29 pruebas v0.4 y bloqueo correcto de desmontaje. Solicitud 
 
 ## v0.5.1 — Compatibilidad USB experimental
 43/43 pruebas v0.5 confirmadas. Diagnóstico bloqueado por hub. RCS-006 Silicon Motion 090c:1000, ruta 1-2.1, USB 480 Mbit/s, padre VIA Labs 2109:2822; CH340 1a86:7523 en bus 005, hub Terminus 1a40:0101 con teclado y ratón en bus 007. No se confirma ubicación física de hubs ni identidad del CH340. Usuario recuerda hub para ESP y NFC y aprueba PR #14 y D14. Se permite almacenamiento dedicado tras hub, se conserva restricción de un solo disco USB y se verifica inventario de otros dispositivos antes/después. Seis pruebas nuevas pendientes. Sin cambios en SteamMachine, CAD ni firmware.
+
+## Actualización mecánica vigente — 2026-12-11
+Las decisiones siguientes prevalecen sobre las propuestas históricas anteriores. Fuente: conversación de desarrollo Game Modules y pruebas físicas comunicadas por el usuario.
+
+- Base 180 × 126 × 76 mm aprobada; conservar estética original, gris y negro mate y difusor translúcido.
+- Cartucho 104 × 85 × 16 mm: v0.4 impreso, montado y ajuste satisfactorio. Pokopia ejecutado desde Kingston 64 GB sin tirones comunicados. No equivale a validar todos los juegos ni SSD.
+- v0.5: soporte integrado en carcasa específica por dispositivo, tapa común, ventilación y guías asimétricas obligatorias. Carcasa en impresión; guías y conexión conjunta pendientes.
+- Soportes USB-A/C: ajuste y distancias entre tornillos confirmados; agujeros M2 originales demasiado pequeños. Corrección nominal Ø2,6 mm pendiente de prueba.
+- Reserva de cable de 20 mm detrás de cada conector, además de 25 mm rígidos. Separación de centros 46 mm e inserción 15 mm son propuestas pendientes de validación.
+- Electrónica actual: ESP32-S2 Mini, hub UGREEN CM195, SG90, OLED SSD1309 2,42 pulgadas I2C (recepción prevista 14/12), WS2812B y EJECT metálico. Sustituyen candidatos históricos donde corresponda.
+- Pendientes: pestillo mecánico sin consumo de retención, microrruptores, presupuesto USB e inrush, integración segura con Bazzite, interferencias, frontal OLED y carcasa definitiva. Objetivo de montaje 15/12, no garantía.
+- No se declara STL definitivo ni validación de la base. Numeración mecánica independiente del software.
