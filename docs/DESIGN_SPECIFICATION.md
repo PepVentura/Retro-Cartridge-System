@@ -1,6 +1,6 @@
 # Game Modules — Especificación de diseño
 
-**Revisión documental:** 0.3 · 2026-12-04. No es plano de fabricación.
+**Revisión documental:** 0.4 · 2026-12-11. No es plano de fabricación.
 
 ## Referencia estética prioritaria
 El primer diseño conceptual aprobado es la referencia maestra. No simplificar el exterior ni cambiar su tamaño sin consultar al usuario. Imagen: [rcs-concept-v0.1.jpg](../assets/concept/rcs-concept-v0.1.jpg). El usuario confirma la incorporación de la imagen y del SCAD a las fuentes del proyecto; queda pendiente el cotejo visual detallado.
@@ -10,8 +10,8 @@ Rasgos recuperados de las conversaciones: laterales inclinados, gris metalizado,
 ## Dimensiones (mm)
 | Elemento | Propuesta inicial | SCAD v0.1 | Definitivo |
 |---|---|---|---|
-| Base ancho × fondo × alto | 180 × 126 × 56 | 160 × 110 × 55 | Pendiente |
-| Cartucho | 84 × 58 × 16 | No modelado completo | Pendiente |
+| Base ancho × fondo × alto | 180 × 126 × 56 | 160 × 110 × 55 | 180 × 126 × 76 (aprobado) |
+| Cartucho | 84 × 58 × 16 | No modelado completo | 104 × 85 × 16 (aprobado) |
 | Ranura | No recuperada | cart_w=104, cart_d=18 | Pendiente |
 | Pared | No recuperada | 2,4 | Pendiente |
 | Holgura | No recuperada | 0,6 por lado | Pendiente |
@@ -55,3 +55,16 @@ Requisito confirmado: mensajes visibles en castellano, incluidos avisos y expuls
 
 ## D14 — Coexistencia USB (2026-12-06)
 Requisito confirmado: Game Modules debe coexistir con SteamMachine UM790, su ESP32, lector NFC y hub existente. La expulsión debe dirigirse exclusivamente al almacenamiento del cartucho; preservar hubs, periféricos y comunicación de ambos proyectos. No modificar steammachine.service ni su firmware. Validar continuidad funcional antes y después de expulsar, también con el futuro hub de Game Modules.
+
+## Requisitos vigentes de mecánica v0.7
+Prevalecen sobre las propuestas históricas de este documento.
+
+- Conservar referencia visual original, laterales inclinados, frontal escalonado, iluminación inferior azul, OLED y EJECT; acabado PLA gris/negro mate y difusor ELEGOO PLA+ translúcido. No simplificar.
+- Cartucho: pared nominal 2 mm, soporte integrado en carcasa trasera específica por almacenamiento, tapa frontal desmontable y carátula intercambiable. Mantener compatibilidad futura SSD si cabe.
+- Guías laterales asimétricas obligatorias: actuar antes del contacto USB, impedir inserción invertida y descargar esfuerzos del conector. Geometría exacta pendiente de prueba.
+- Ventilación pasiva trasera obligatoria; rendijas propuestas de 2 mm con separación 2 mm, sin interferir con soportes ni fijaciones. Eficacia térmica pendiente.
+- Base dual USB-A/C, cada cartucho un conector en posición diferenciada. Separación nominal propuesta 46 mm. Soportes desmontables, centros de tornillos 29/17 mm validados; agujeros Ø2,6 mm propuestos tras fallo de ajuste M2.
+- Reserva libre de 45 mm por conector en su eje (25 rígidos + 20 cable). Con altura 76, suelo nominal 3 e inserción propuesta 15 mm, quedan 13 mm teóricos; verificar geometría y radios reales.
+- Pestillo mecánico que soporte extracción sin cargar servo ni USB; SG90 solo acciona fuera de juego y tras desmontaje seguro. Propuesta de sensores de asiento, cierre y apertura. No liberar ante fallo de desmontaje.
+- OLED actual SSD1309 2,42 pulgadas I2C; frontal independiente, medidas finales pendientes. ESP32-S2 Mini sustituye candidato C3. Mensajes en castellano y coexistencia SteamMachine siguen vigentes.
+- Base definitiva, ventilación posterior, soportes y difusor pendientes de CAD y validación física. No fabricar en serie con esta revisión.
