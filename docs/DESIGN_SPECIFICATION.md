@@ -71,3 +71,6 @@ Prevalecen sobre las propuestas históricas de este documento.
 
 ## Interfaz Kingston v1.0 congelada — 2026-12-11
 104 × 85 × 16 mm, guías asimétricas, ventilación, soporte Kingston y collar USB integrados, chaflán nominal 0,5 mm, ajuste axial RC2 de 0,8 mm. Encaje con posicionador y USB-A confirmado; RC2 probado satisfactoriamente por usuario. No cambiar geometría sin aprobación. Eliminar retenedor independiente. USB-C pendiente de dispositivo real; bloqueo automático no validado.
+
+## D15 — RCS Control: recuperación del enclavamiento desde Bazzite (2026-12-11)
+Requisito aprobado por el usuario: pequeña aplicación gráfica de mantenimiento para abrir desde el PC un pestillo que haya quedado cerrado. El desbloqueo debe usar las mismas comprobaciones que EJECT: juego detenido, almacenamiento identificado y desmontado de forma segura, autorización vigente y sensores coherentes; ante fallo o incertidumbre no accionar apertura. Propuestas aprobadas para la fase posterior: diagnóstico ESP32 y tres sensores, expulsión segura, calibración del servo y control LED. Prever liberación mecánica de emergencia independiente del ESP32 y servo, con advertencia de apagar/desmontar antes de extraer. Diseño físico y protocolo pendientes; no implementar bypass de seguridad. No retrasar fabricación de la base.
