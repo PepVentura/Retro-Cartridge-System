@@ -1,0 +1,178 @@
+[
+  {
+    "file": "01_superior_gris.stl",
+    "faces": 5424,
+    "nominal_mm": [
+      180.0,
+      126.0,
+      58.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 113.547
+  },
+  {
+    "file": "02_inferior_negra.stl",
+    "faces": 7436,
+    "nominal_mm": [
+      180.0,
+      126.0,
+      7.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 107.719
+  },
+  {
+    "file": "03_zocalo_negro.stl",
+    "faces": 1628,
+    "nominal_mm": [
+      180.0,
+      126.0,
+      11.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 20.041
+  },
+  {
+    "file": "04_difusor_translucido.stl",
+    "faces": 1088,
+    "nominal_mm": [
+      180.0,
+      126.0,
+      2.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 6.65
+  },
+  {
+    "file": "05_guia_cartucho.stl",
+    "faces": 728,
+    "nominal_mm": [
+      121.0,
+      29.0,
+      4.0
+    ],
+    "min_z": -0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 6.45
+  },
+  {
+    "file": "06_cuna_UGREEN_CM195.stl",
+    "faces": 1180,
+    "nominal_mm": [
+      135.0,
+      21.4,
+      8.665
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 5.653
+  },
+  {
+    "file": "07_retenedor_der_x2.stl",
+    "faces": 184,
+    "nominal_mm": [
+      8.5,
+      6.8,
+      7.05
+    ],
+    "min_z": -0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 0.245
+  },
+  {
+    "file": "08_retenedor_izq_x2.stl",
+    "faces": 184,
+    "nominal_mm": [
+      8.5,
+      6.8,
+      7.05
+    ],
+    "min_z": -0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 0.245
+  },
+  {
+    "file": "09_probeta_frontal_der.stl",
+    "faces": 224,
+    "nominal_mm": [
+      11.05,
+      14.3,
+      15.2
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 0.896
+  },
+  {
+    "file": "10_probeta_frontal_izq.stl",
+    "faces": 224,
+    "nominal_mm": [
+      11.05,
+      14.3,
+      15.2
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 0.896
+  },
+  {
+    "file": "11_probeta_salida_USB.stl",
+    "faces": 28,
+    "nominal_mm": [
+      26.0,
+      2.8,
+      11.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 0.258
+  }
+]
