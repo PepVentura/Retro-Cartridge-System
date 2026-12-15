@@ -121,3 +121,8 @@ Medidas comunicadas por el usuario salvo indicación nominal. Precios actuales n
 | Microrruptores de rodillo | 3 unidades, espesor 5,5 mm | Adquiridos; resto de cotas por verificar |
 
 Auxiliares adquiridos: SN74AHCT125N, 2 × 330 Ω, 3 × 10 kΩ, 2 × 100 nF, 2 × 470 µF/10 V, zócalo DIP14 y placa perforada. Verificar corriente, inrush, alimentación y control MOSFET antes de conectar. Alimentación por USB sin fuente externa prevista, no validada. Servo solo fuera de ejecución; retención mecánica sin corriente. Reservar 20 mm detrás de cada USB; agujeros nominales Ø2,6 mm pendientes de prueba.
+
+## 14. Medidas y recepción confirmadas — 2026-12-15
+OLED SSD1309 I2C 2,42 pulgadas 128 × 64 recibido el 13/12. PCB 71 × 42 mm; ventana 58 × 29 mm; centros de fijación 68 × 38 mm; agujeros Ø3 mm; grosor total 13 mm; cristal 2 mm sobre PCB; márgenes de ventana superior 3, izquierdo 7,5, inferior 10 y derecho 5,5 mm. Cuatro pines SDA/SCL/VCC/GND y RES sin pin; direcciones serigrafiadas 0x78/0x7A (7 bits 0x3C/0x3D), dirección efectiva y alimentación pendientes de prueba. Probeta mecánica validada por usuario. Reserva de 25 mm con cableado propuesta, no medida.
+
+Hub CM195: ajuste dimensional de probeta confirmado el 15/12; acceso a puertos y cable requiere rediseño. SG90: brazo doble de 35 mm, segundo agujero a 8,5 mm del eje; galga nominal 1,8 mm seleccionada por usuario. Pololu retrasado según aviso del 12/12, recepción no confirmada.
