@@ -131,3 +131,10 @@ Confirmado por usuario el 11/12/2026: RCS Control permitirá solicitar desbloque
 
 ## D16 — Accesorio de almacenamiento y transporte
 Usuario confirma concepto modular ampliable tipo opción 2 y posibilidad de transporte. RCS Cartridge Rack queda pendiente para el final del proyecto. No se ha iniciado CAD ni fabricación; capacidad y sistema de cierre pendientes. Véase DESIGN_SPECIFICATION.md, D16.
+
+## Validaciones mecánicas — 2026-12-15
+- OLED recibido el 13/12; probeta v0.8.1 montada, usuario confirma ventana enrasada, fijaciones correctas y ausencia de presión sobre cristal. Electrónica y cableado pendientes.
+- Hub UGREEN: usuario confirma ajuste perfecto en longitud y anchura de la probeta. Fotografías muestran pared terminal que obstaculiza cable y paredes laterales que dificultan acceso a puertos. Soporte definitivo abierto pendiente.
+- Banco de pestillo: deslizamiento manual y encaje en probeta confirmados; biela pivota correctamente, agujero nominal 1,8 mm elegido. Elevación de 28 mm comprobada por usuario; interferencia del tornillo con tapa motivó propuesta v0.8.0 de tapa abierta. Validación motorizada y retención sin corriente pendientes.
+- Frontal v0.8.2 RC1: usuario detectó rebaje de emblema en cara interior; RC2 corregido según conversación, impresión y unión pendientes de confirmación. No liberar carcasa completa hasta verificar integración.
+- Pololu: retraso de ocho días comunicado el 12/12; recepción actual no confirmada. No modifica requisito de alimentación USB.
