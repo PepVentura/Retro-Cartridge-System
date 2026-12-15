@@ -1,0 +1,58 @@
+{
+  "Frontal RC2, en asiento": {
+    "pares": 12,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Retenedores contra la cubierta": {
+    "pares": 4,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Piezas exteriores en apilado": {
+    "pares": 4,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Guía con cubierta": {
+    "pares": 1,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Cartucho nominal por la ranura": {
+    "pares": 2,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Chasis sobre base y entre paredes": {
+    "pares": 4,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Puente y torres con las piezas nuevas": {
+    "pares": 18,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Cuna con geometría exterior y chasis": {
+    "pares": 5,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Hub nominal de canto": {
+    "pares": 7,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Inserción del frontal RC2 a +0.4 mm": {
+    "pares": 2,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Inserción del frontal RC2 a +1.5 mm": {
+    "pares": 2,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Inserción del frontal RC2 a +4 mm": {
+    "pares": 2,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Inserción del frontal RC2 a +8 mm": {
+    "pares": 2,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Inserción del frontal RC2 a +12 mm": {
+    "pares": 2,
+    "solapes_gt_0_035_mm3": []
+  }
+}
