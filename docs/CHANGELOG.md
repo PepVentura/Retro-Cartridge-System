@@ -27,3 +27,15 @@ Numeración independiente del software. Fuente: conversación Game Modules, prue
 
 ## Requisito D16 — 2026-12-11
 - Registrado accesorio futuro RCS Cartridge Rack modular, ampliable y transportable, confirmado por usuario. Diseño y fabricación aplazados hasta finalizar la base principal.
+
+## v0.7.5–v0.8.0 — pruebas de banco
+- Galga y biela probadas; agujero nominal 1,8 mm seleccionado. Pestillo manual y cuna SG90 probados. Elevación 28 mm confirmada; tapa abierta propuesta por interferencia con tornillo. No validado bajo motor.
+
+## v0.8.1 — 2026-12-13
+- OLED recibido, medido y soporte mecánico validado por usuario.
+
+## v0.8.2 — frontal
+- RC1: error de orientación del rebaje del emblema detectado por usuario. RC2: corrección comunicada; validación física pendiente.
+
+## v0.8.3 — 2026-12-15, en desarrollo
+- Ajuste dimensional de probeta UGREEN confirmado. Rediseño abierto para puertos y cable pendiente de CAD y prueba. Carcasa completa no liberada. Actualización exclusivamente documental.
