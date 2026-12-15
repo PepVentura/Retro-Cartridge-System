@@ -77,3 +77,9 @@ Requisito aprobado por el usuario: pequeña aplicación gráfica de mantenimient
 
 ## D16 — RCS Cartridge Rack modular y transportable (2026-12-11)
 Requisito confirmado por el usuario: accesorio de almacenamiento de cartuchos basado en módulos ampliables (opción 2), con posibilidad de transporte. Desarrollar al final del proyecto, sin retrasar la base principal. Propuestas pendientes de validación: cinco cartuchos por módulo, unión desmontable entre módulos, tapa o sistema de retención para transporte, protección de conectores USB-A/C sin cargar sobre ellos, estética gris y negro mate coherente con RCS, OpenSCAD paramétrico e impresión Kobra X. Mantener geometría del cartucho v1.0. Capacidad, cierre, asa y dimensiones no aprobados todavía; verificar retención y resistencia antes de transportar.
+
+## Integración mecánica v0.8.1–v0.8.3 — 2026-12-15
+- Conservar geometría del soporte OLED v0.8.1 validado físicamente el 13/12: ventana desplazada según medidas de HARDWARE.md, fijaciones sin presión sobre cristal, cable flexible libre. Profundidad con cableado pendiente.
+- Hub: conservar dimensiones interiores de probeta cuyo ajuste confirmó el usuario. Requisito funcional: acceso libre a puertos y salida del cable sin presión. Propuesta: cuna abierta, retención desmontable y fijaciones M3; comprobar posición respecto al chasis y carcasa antes de fabricar.
+- Frontal: rebaje del emblema accesible desde exterior; conservar estética original. RC2 pendiente de validación física. No modificar soporte OLED validado.
+- Mecanismo: elevación de 28 mm validada en banco, tapa abierta propuesta para evitar interferencia con tornillo de biela; integración, recorrido motorizado y retención mecánica sin corriente pendientes.
