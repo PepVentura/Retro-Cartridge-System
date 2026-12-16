@@ -1,0 +1,98 @@
+{
+  "cables_nominales_72": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_58": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_65": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_69": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_72": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_73": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_74.5": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_74.75": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_74": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_75.5": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_75": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "correcta_76": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "invertida_58": {
+    "resultado": "interseccion",
+    "interseccion_mm3": 26.81009
+  },
+  "invertida_65": {
+    "resultado": "interseccion",
+    "interseccion_mm3": 30.24577
+  },
+  "invertida_69": {
+    "resultado": "interseccion",
+    "interseccion_mm3": 23.31572
+  },
+  "invertida_72": {
+    "resultado": "interseccion",
+    "interseccion_mm3": 9.51007
+  },
+  "invertida_73": {
+    "resultado": "interseccion",
+    "interseccion_mm3": 5.10908
+  },
+  "invertida_74.5": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "invertida_74.75": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "invertida_74": {
+    "resultado": "interseccion",
+    "interseccion_mm3": 0.78239
+  },
+  "invertida_75.5": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "invertida_75": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "invertida_76": {
+    "resultado": "sin_interseccion",
+    "interseccion_mm3": 0
+  },
+  "techo_72": {
+    "resultado": "contacto",
+    "interseccion_mm3": 0.0
+  }
+}
