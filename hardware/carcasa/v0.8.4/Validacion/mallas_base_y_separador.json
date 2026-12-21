@@ -1,0 +1,50 @@
+[
+  {
+    "file": "02_inferior_negra.stl",
+    "faces": 7436,
+    "nominal_mm": [
+      180.0,
+      126.0,
+      7.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 107.719
+  },
+  {
+    "file": "13_separador_montaje_x4.stl",
+    "faces": 320,
+    "nominal_mm": [
+      10.8,
+      10.8,
+      11.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 0.889
+  },
+  {
+    "file": "02_reexportada.stl",
+    "faces": 7436,
+    "nominal_mm": [
+      180.0,
+      126.0,
+      7.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 107.719
+  }
+]

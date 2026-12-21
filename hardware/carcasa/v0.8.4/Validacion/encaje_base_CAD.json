@@ -1,0 +1,46 @@
+{
+  "Base, conjunto de referencia": {
+    "pares": 11,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Apoyos temporales en montaje a cota nominal": {
+    "pares": 40,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Puente y torres con cubierta, frontal y guía existentes": {
+    "pares": 12,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Frontal y difusor": {
+    "pares": 2,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Chasis con los restantes componentes del montaje de referencia": {
+    "pares": 4,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Control positivo: bloque invadiendo la base": {
+    "pares": 1,
+    "solapes_gt_0_035_mm3": [
+      {
+        "a": "02_inferior_negra",
+        "b": "Cube.002",
+        "mm3": 800.0,
+        "bounds_xyz": [
+          [
+            -10.0,
+            10.0
+          ],
+          [
+            -10.0,
+            10.0
+          ],
+          [
+            2.0,
+            4.0
+          ]
+        ]
+      }
+    ]
+  }
+}

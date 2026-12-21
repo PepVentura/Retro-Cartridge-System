@@ -1,8 +1,10 @@
 # v0.8.4 · validación y cambios frente a v0.8.3 RC2
 
+> Actualización: [base 02 y separadores temporales](BASE_02_MONTAJE.md), con su validación CAD separada. No se ha comprobado el cierre físico.
+
 ## Validado físicamente
 
-Pep confirmó el 16 de diciembre que las cuatro piezas de prueba (dos probetas y dos retenedores) pasaron el encaje en su frontal v0.8.2 RC2. La unión y el frontal no se editan. La cubierta 01, el difusor 04 y los STL 07, 08, 09 y 10 de este lote son los mismos **byte a byte** que los del ZIP v0.8.3 RC2. No se ha probado el alojamiento completo montado ni laminado la cubierta en su perfil particular.
+Pep confirmó el 16 de diciembre que las cuatro piezas de prueba (dos probetas y dos retenedores) pasaron el encaje en su frontal v0.8.2 RC2. La unión y el frontal no se editan. La cubierta 01, el difusor 04 y los STL 07, 08, 09 y 10 de este lote son los mismos **byte a byte** que los del ZIP v0.8.3 RC2. Pep confirmó después que la cubierta y el difusor están impresos y que la guía asimétrica funciona. Eso no confirma el margen físico al insertar un cartucho al revés ni el alojamiento completo.
 
 ## Comprobado en digital
 
@@ -14,7 +16,7 @@ Pep confirmó el 16 de diciembre que las cuatro piezas de prueba (dos probetas y
 
 ## Pendiente, sin bloquear la cubierta ni el difusor
 
-- Desbloqueo desde el exterior con tapa desmontable y mecanismo que funcione con servo agarrotado, no solo apagado. Definir recorrido y tamaño después de medir el pestillo en posición real. Base y zócalo quedan retenidos.
+- Desbloqueo desde el exterior con tapa desmontable y mecanismo que funcione con servo agarrotado, no solo apagado. Definir recorrido y tamaño después de medir el pestillo en posición real. La base 02 se libera para montaje en seco. Zócalo 03 y desbloqueo final siguen pendientes.
 - Montaje en seco, altura de la clavija Kingston y posición real del USB del puente. Comprobación de las clavijas y curvatura del CM195 en la posición de canto. Validación térmica, óptica y prueba completa de expulsión.
 - La cubierta, el frontal y la banda translúcida quedan fuera de cualquier recorte del sistema de desbloqueo. Si hace falta ajuste superior de la entrada, se hace en la guía atornillable; el cableado se ajusta mediante su recorrido o la cuna.
 

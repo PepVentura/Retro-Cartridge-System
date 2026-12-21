@@ -1,10 +1,14 @@
 # RCS v0.8.4 · cierre de mecánica y cableado
 
+## Orden de montaje actualizado
+
+Primero se imprime la base 02 y se comprueba físicamente el apilado con el chasis, el difusor, la cubeta y el frontal RC2. Los separadores 13 permiten mantener la cota del zócalo mientras se diseña el 03 final. Ver [guía de la base](BASE_02_MONTAJE.md). No se fijarán ni se volverán a posicionar el servo y el pestillo antes de disponer de ese montaje.
+
 ## Acceso manual al pestillo
 
 La posición del elevador y del pestillo se ensayó en banco; el montaje sobre chasis con cartucho y puente no fija aún sus coordenadas reales. La cota de elevación de 28 mm y el esquema v0.7.7 no posicionan por sí solos un orificio en la carcasa. No se publica un STL perforado ni una tapa de tamaño supuesto.
 
-- **Frontera fija del diseño:** frontal RC2 y unión, cubierta gris y difusor no se recortan para el desbloqueo. Diseñar la tapa y el recorrido en un lateral negro o por la parte inferior, eligiendo después de presentar el pestillo, las torres y los cables.
+- **Frontera fija del diseño:** frontal RC2 y unión, cubierta gris y difusor no se recortan para el desbloqueo. Reservar provisionalmente la tapa y el recorrido para el zócalo 03; no perforar la base 02 a ciegas. Ajustar el mecanismo con una pieza desmontable sobre el chasis si el montaje real lo pide. El acceso manual no está verificado.
 - **Dos fallos distintos:** sin electricidad y con servo bloqueado mecánicamente. No basta con empujar el brazo de un servo inmovilizado. La herramienta o el mando de servicio debe separar primero la biela del pestillo o evitar la transmisión, y luego permitir el retroceso completo del pestillo. La tapa debe impedir accionamiento casual; una tapa enrasada y desmontable con herramienta es la primera opción.
 - **Datos del montaje:** fotos en planta y perfil con escala, puente atornillado y cartucho presentado; posición de la punta en cerrado y retracción real, tipo de cabezal de la biela, acceso lateral/inferior, interferencias con torre, tornillos y serigrafía. Usar referencias del chasis, no medir desde un borde de la mesa.
 - **Ensayo de aceptación:** dispositivo apagado y desconectado, cartucho de prueba, servo inmovilizado manualmente en cerrado. Abrir la tapa, desacoplar sin forzar ni arrancar el tornillo del brazo, retirar completamente el pestillo, extraer el cartucho y restablecer el enclavamiento. Verificar tapa cerrada en uso normal y ningún contacto con cables o conectores.
