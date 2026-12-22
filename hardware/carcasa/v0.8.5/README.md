@@ -9,6 +9,10 @@
 
 [Conjunto montado](Renders/01_Conjunto_v085.jpg) · [Despiece](Renders/02_Despiece_v085.jpg) · [Decisiones y comprobaciones](VALIDACION.md). Los renders salen de las mallas reales. El cartucho del render está presentado en la guía, no conectado. Para editar el zócalo, conserva la estructura del repositorio: usa el [SCAD congelado de v0.8.4](../v0.8.4/OpenSCAD/carcasa_RC2_congelada.scad) como dependencia.
 
+## Guía integrada: solo probeta por ahora
+
+[Imprimir y probar la probeta](PROBETA_GUIA_INTEGRADA.md) antes de reimprimir la cubeta por acabado. La cubeta definitiva no está liberada; las torretas y el zócalo no cambian.
+
 ## Impresión en Anycubic Kobra X
 
 - STL en milímetros, escala 100 %, en la orientación incluida: torretas tumbadas sobre su pared larga y zócalo plano con su cara inferior en la cama. Punto de partida con boquilla 0,4 mm y perfil de PLA/PLA+ calibrado: capa 0,20 mm, 4 perímetros y 5 capas superiores e inferiores.

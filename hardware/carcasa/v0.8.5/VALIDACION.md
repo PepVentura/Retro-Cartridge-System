@@ -14,6 +14,10 @@ Decisiones ([incidencia #18](https://github.com/PepVentura/Retro-Cartridge-Syste
 - [Comparaciones booleanas en Blender](Validacion/encaje_CAD.json): sin solapes relevantes por encima de 0,035 mm³ entre las dos piezas prioritarias y base, difusor, puente, cubeta y frontal de referencia; se incluyeron retenedores, guía y un calibre digital en los cuatro pasos del puente. Los conectores todavía requieren comprobar su paso y la reserva adicional de 20 mm de cable en el montaje real. Control positivo de 800 mm³.
 - **Límite detectado al insertar el Kingston:** las siete poses estáticas nominales con la cara plástica inferior entre Z57 y Z86 pasaron sin solape. A Z56,75 y Z53,02 la guía interfiere con el final de las ranuras laterales del cartucho CAD. La geometría da Z≈56,88 como límite teórico (extremo superior de la llave Z≈85,88 menos ranura de 29 mm). El arte del conjunto representa Z57,25, no una conexión eléctrica. Dado que el ensayo de Pep sí confirmó introducción, no se cambian piezas impresas ni se da por hecho que esté al tope real: queda por medir el USB montado y la posición alcanzada sin presión. No se ha medido el juego lateral o la resistencia real.
 
+## Probeta posterior de guía integrada
+
+[Prueba local de cubeta y guía integradas](PROBETA_GUIA_INTEGRADA.md): solo probeta. El límite de inserción descrito arriba corresponde a la guía desmontable; la probeta usa otra profundidad de llave. No sustituye una comprobación física ni autoriza reimprimir la cubeta.
+
 ## Siguiente orden, una vez comprobados estos STL
 
 1. Montar y alinear los USB reales, verificar asiento y ruta de cables.

@@ -1,0 +1,18 @@
+[
+  {
+    "file": "05_probeta_guia_integrada.stl",
+    "faces": 96,
+    "nominal_mm": [
+      121.0,
+      29.0,
+      6.85
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 11.656
+  }
+]

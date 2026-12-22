@@ -1,0 +1,286 @@
+{
+  "modelo": "Kingston RC2; malla de plastico, sin metal ni USB real; insercion recta centrada",
+  "coordenadas": "Z es cara plastica inferior; exterior del techo Z86; cara del puente desnudo Z53",
+  "criterio_mm3": 0.035,
+  "normal": [
+    {
+      "z_mm": 53.02,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 54,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 55,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 56,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 57,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 58,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 59,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 60,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 61,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 62,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 63,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 64,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 65,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 66,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 67,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 68,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 69,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 70,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 71,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 72,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 73,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 74,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 76,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 77,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 78,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 79,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 80,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 81,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 82,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 83,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 84,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 85,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 86,
+      "solape_mm3": 0.0
+    }
+  ],
+  "invertida_descenso": [
+    {
+      "z_mm": 86.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 85.75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 85.5,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 85.25,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 85.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 84.75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 84.5,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 84.25,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 84.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 83.75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 83.5,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 83.25,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 83.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 82.75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 82.5,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 82.25,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 82.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 81.75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 81.5,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 81.25,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 81.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 80.75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 80.5,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 80.25,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 80.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 79.75,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 79.5,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 79.25,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 79.0,
+      "solape_mm3": 0.0
+    },
+    {
+      "z_mm": 78.75,
+      "solape_mm3": 0.33088
+    },
+    {
+      "z_mm": 78.5,
+      "solape_mm3": 1.48588
+    },
+    {
+      "z_mm": 78.25,
+      "solape_mm3": 2.64089
+    },
+    {
+      "z_mm": 78.0,
+      "solape_mm3": 3.79589
+    },
+    {
+      "z_mm": 77.75,
+      "solape_mm3": 4.91789
+    }
+  ],
+  "primera_interferencia_invertida_entre_z_mm": [
+    78.75,
+    79.0
+  ],
+  "control_normal_z50_75_mm3": 3.33389
+}
