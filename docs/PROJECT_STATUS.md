@@ -1,8 +1,16 @@
 # Game Modules — Estado del proyecto
 
-**Revisión documental:** 1.0 · 2026-12-11
+**Revisión documental:** actualización mecánica v0.8.5 · 2026-12-22
 **Nombre histórico:** Retro Cartridge System (RCS).
-**Fase:** prototipo mecánico v0.7 en desarrollo; cartucho v0.4 validado; software con validaciones independientes.
+**Fase:** montaje en seco v0.8.5; base definitiva y bloqueo pendientes. Software con validaciones independientes.
+
+## Estado mecánico actual · v0.8.5
+
+Pep comprobó la entrada del cartucho y el espacio disponible para el bloqueo con pilares de 44 mm y zócalo de 21 mm. Base 02, cubeta, frontal RC2 y difusor ya impresos. La base 02 se reutiliza sin modificar como banco. Se entregan solo los pilares y el zócalo; retirados del apilado el chasis intermedio y los separadores de montaje.
+
+[Archivos y guía de montaje](../hardware/carcasa/v0.8.5/README.md) · [Validación y orden posterior](../hardware/carcasa/v0.8.5/VALIDACION.md). El nuevo conjunto exterior nominal mide 180 × 126 × 86 mm (+10 mm en altura). La prueba de Pep no valida los STL nuevos, el fondo de inserción en el USB ni el bloqueo. El CAD señala un límite con la guía conservada cerca de Z57; primero se alinea el USB real, después se fija el servo. Hub abierto y desmontable, orientación no decidida.
+
+Las secciones siguientes documentan etapas históricas; la actualización v0.8.5 prevalece en lo que cambia.
 
 ## Fuentes y alcance
 - S1: conversación «Diseño De Cartuchos Retro», antecedentes del 3–4 de diciembre de 2026.

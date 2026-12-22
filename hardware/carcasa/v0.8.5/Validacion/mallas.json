@@ -1,0 +1,34 @@
+[
+  {
+    "file": "01_pilar_44mm_x4.stl",
+    "faces": 896,
+    "nominal_mm": [
+      16.0,
+      16.0,
+      44.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 8.43
+  },
+  {
+    "file": "03_zocalo_negro_21mm.stl",
+    "faces": 1640,
+    "nominal_mm": [
+      180.0,
+      126.0,
+      21.0
+    ],
+    "min_z": 0.0,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 40.479
+  }
+]

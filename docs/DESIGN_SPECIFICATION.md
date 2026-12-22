@@ -1,6 +1,12 @@
 # Game Modules — Especificación de diseño
 
-**Revisión documental:** 0.4 · 2026-12-11. No es plano de fabricación.
+## Cambio mecánico aprobado · v0.8.5
+
+Altura exterior 86 mm (+10 sobre el nominal histórico de 76), huella intacta 180 × 126 mm. El zócalo negro crece de 11 a 21 mm conservando perfil, chaflanes y la posición relativa de la unión RC2. El apilado exterior es suelo 5 mm + difusor 2 mm + zócalo 21 mm + cubeta 58 mm. Frontal, cubeta, guía, difusor y puente existentes sin cambios.
+
+Cuatro pilares de 44 mm apoyados en la base, con patrón del puente X ±60/Y −8,+22 mm, sin chasis ni separadores. Fijación futura directa con tornillos e insertos tras medir todos los componentes. No mecanizar ni reimprimir la base ahora. No fijar todavía el servo, el pestillo, microinterruptores, ESP32, Pololu ni la orientación del hub. Hub abierto y desmontable con acceso a los conectores. [Cotas y ensayos](../hardware/carcasa/v0.8.5/VALIDACION.md). Las secciones siguientes de diseño permanecen como antecedentes.
+
+**Revisión documental:** v0.8.5 · 2026-12-22. Prototipo de montaje; no plano de fabricación definitiva.
 
 ## Referencia estética prioritaria
 El primer diseño conceptual aprobado es la referencia maestra. No simplificar el exterior ni cambiar su tamaño sin consultar al usuario. Imagen: [rcs-concept-v0.1.jpg](../assets/concept/rcs-concept-v0.1.jpg). El usuario confirma la incorporación de la imagen y del SCAD a las fuentes del proyecto; queda pendiente el cotejo visual detallado.

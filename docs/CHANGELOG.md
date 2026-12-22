@@ -1,6 +1,14 @@
 # Registro de cambios mecánicos RCS
 
-Numeración independiente del software. Fuente: conversación Game Modules, pruebas comunicadas por el usuario hasta 2026-12-11.
+Numeración independiente del software. Fuente: conversación Game Modules y comprobaciones del repositorio.
+
+## v0.8.5 — 2026-12-22
+- Pilares de 44 mm para el puente existente y zócalo RC2 de 21 mm; sin chasis ni separadores. Altura nominal de la carcasa 86 mm (+10).
+- Reutilizada la base impresa como banco. Se conservan frontal RC2, cubeta gris y difusor de 2 mm. No se fija herraje, orientación del hub ni enclavamiento definitivo.
+- [Entrega de las dos piezas y renders](../hardware/carcasa/v0.8.5/README.md) con comprobaciones digitales separadas de la inserción física y de la conexión USB pendiente.
+
+## v0.8.4 — 2026-12
+- Unión del frontal RC2 y guía asimétrica probadas; cubierta y difusor impresos. Base inferior 02 liberada como referencia de montaje.
 
 ## v0.7 — 2026-12-11
 - Aprobada base 180 × 126 × 76 mm. Estudio de ocupación; inserción de 15 mm provisional. No es liberación de fabricación.
@@ -15,4 +23,4 @@ Numeración independiente del software. Fuente: conversación Game Modules, prue
 - Cartucho 104 × 85 × 16 mm, bandeja Kingston independiente. Usuario confirma montaje y ajuste perfecto. Pokopia probado desde Kingston 64 GB sin tirones. SSD aplazado, no descartado.
 
 ## Pendientes
-- CAD/STL de estas revisiones por incorporar y verificar en repositorio; base, bloqueo, electrónica y pruebas de integración pendientes. No modificar software ni firmware en esta actualización documental.
+- Base definitiva, bloqueo, electrónica y pruebas de integración pendientes. No modificar software ni firmware en esta actualización documental.
