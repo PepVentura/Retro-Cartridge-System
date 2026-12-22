@@ -3,7 +3,8 @@
 Numeración independiente del software. Fuente: conversación Game Modules y comprobaciones del repositorio.
 
 ## v0.8.5 — 2026-12-22
-- Pilares de 44 mm para el puente existente y zócalo RC2 de 21 mm; sin chasis ni separadores. Altura nominal de la carcasa 86 mm (+10).
+- Torretas originales de 44 mm para el puente existente y zócalo RC2 de 21 mm; sin chasis ni separadores. Altura nominal de la carcasa 86 mm (+10).
+- Corrección de [Incidencia #18](https://github.com/PepVentura/Retro-Cartridge-System/issues/18): se acorta el OpenSCAD de las torretas existentes conservando la unión del puente. Se retiran los pilares independientes de la rama y se registra el portatiras LED de 9 × 1 mm como tarea pendiente.
 - Reutilizada la base impresa como banco. Se conservan frontal RC2, cubeta gris y difusor de 2 mm. No se fija herraje, orientación del hub ni enclavamiento definitivo.
 - [Entrega de las dos piezas y renders](../hardware/carcasa/v0.8.5/README.md) con comprobaciones digitales separadas de la inserción física y de la conexión USB pendiente.
 

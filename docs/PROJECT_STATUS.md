@@ -6,9 +6,9 @@
 
 ## Estado mecánico actual · v0.8.5
 
-Pep comprobó la entrada del cartucho y el espacio disponible para el bloqueo con pilares de 44 mm y zócalo de 21 mm. Base 02, cubeta, frontal RC2 y difusor ya impresos. La base 02 se reutiliza sin modificar como banco. Se entregan solo los pilares y el zócalo; retirados del apilado el chasis intermedio y los separadores de montaje.
+Pep comprobó la entrada del cartucho y el espacio disponible para el bloqueo con torretas de 44 mm y zócalo de 21 mm. Base 02, cubeta, frontal RC2 y difusor ya impresos. La base 02 se reutiliza sin modificar como banco. Se entregan solo las torretas y el zócalo; retirados del apilado el chasis intermedio y los separadores de montaje.
 
-[Archivos y guía de montaje](../hardware/carcasa/v0.8.5/README.md) · [Validación y orden posterior](../hardware/carcasa/v0.8.5/VALIDACION.md). El nuevo conjunto exterior nominal mide 180 × 126 × 86 mm (+10 mm en altura). La prueba de Pep no valida los STL nuevos, el fondo de inserción en el USB ni el bloqueo. El CAD señala un límite con la guía conservada cerca de Z57; primero se alinea el USB real, después se fija el servo. Hub abierto y desmontable, orientación no decidida.
+[Archivos y guía de montaje](../hardware/carcasa/v0.8.5/README.md) · [Validación y orden posterior](../hardware/carcasa/v0.8.5/VALIDACION.md). El nuevo conjunto exterior nominal mide 180 × 126 × 86 mm (+10 mm en altura). La prueba de Pep no valida los STL nuevos, el fondo de inserción en el USB ni el bloqueo. El CAD señala un límite con la guía conservada cerca de Z57; primero se alinea el USB real, después se fija el servo. Hub abierto y desmontable, orientación no decidida. Pendiente el soporte para la tira LED azul de 9 × 1 mm antes de diseñar la base definitiva ([Incidencia #18](https://github.com/PepVentura/Retro-Cartridge-System/issues/18)).
 
 Las secciones siguientes documentan etapas históricas; la actualización v0.8.5 prevalece en lo que cambia.
 

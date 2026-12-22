@@ -3,8 +3,8 @@
     "pares": 11,
     "solapes_gt_0_035_mm3": []
   },
-  "Pilares sobre plano de base y con puente": {
-    "pares": 48,
+  "Torretas sobre plano de base y con puente": {
+    "pares": 24,
     "solapes_gt_0_035_mm3": []
   },
   "Puente bajo la cubierta": {
@@ -12,11 +12,11 @@
     "solapes_gt_0_035_mm3": []
   },
   "Insercion recta nominal del Kingston: siete posiciones libres desde Z57": {
-    "pares": 56,
+    "pares": 42,
     "solapes_gt_0_035_mm3": []
   },
   "Limite nominal con la guia conservada: Z53.02 y Z56.75": {
-    "pares": 16,
+    "pares": 12,
     "solapes_gt_0_035_mm3": [
       {
         "a": "cartucho_ref",
@@ -58,8 +58,8 @@
       }
     ]
   },
-  "Calibre cilindrico nominal de puente y pilares": {
-    "pares": 20,
+  "Calibre cilindrico nominal de puente y torretas": {
+    "pares": 12,
     "solapes_gt_0_035_mm3": []
   },
   "Control positivo": {

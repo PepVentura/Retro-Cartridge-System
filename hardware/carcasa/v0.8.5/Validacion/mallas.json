@@ -1,11 +1,11 @@
 [
   {
-    "file": "01_pilar_44mm_x4.stl",
-    "faces": 896,
+    "file": "01_torreta_44mm_x2.stl",
+    "faces": 556,
     "nominal_mm": [
-      16.0,
-      16.0,
-      44.0
+      44.0,
+      44.0,
+      16.0
     ],
     "min_z": 0.0,
     "components": 1,
@@ -13,7 +13,7 @@
     "nonmanifold_edges": 0,
     "inconsistent_edges": 0,
     "degenerate_faces": 0,
-    "solid_cm3": 8.43
+    "solid_cm3": 15.28
   },
   {
     "file": "03_zocalo_negro_21mm.stl",
