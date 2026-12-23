@@ -8,7 +8,7 @@ Numeración independiente del software. Fuente: conversación Game Modules y com
 - Reutilizada la base impresa como banco. Se conservan frontal RC2, cubeta gris y difusor de 2 mm. No se fija herraje, orientación del hub ni enclavamiento definitivo.
 - [Entrega de las dos piezas y renders](../hardware/carcasa/v0.8.5/README.md) con comprobaciones digitales separadas de la inserción física y de la conexión USB pendiente.
 
-- Probeta de guía integrada con entrada de llaves rebajada para conservar recorrido; pendiente de encaje real antes del STL de la cubeta completa.
+- 23/12: probeta de guía integrada validada por Pep. Publicada la cubeta completa con esa misma guía, sin sus cuatro fijaciones antiguas y sin cambios exteriores. Soportes selectivos en la Kobra X, asiento USB y cables aún por comprobar en el equipo.
 
 ## v0.8.4 — 2026-12
 - Unión del frontal RC2 y guía asimétrica probadas; cubierta y difusor impresos. Base inferior 02 liberada como referencia de montaje.

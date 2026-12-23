@@ -1,0 +1,24 @@
+# v0.8.5 · Cubeta gris con guía asimétrica integrada
+
+**Imprime únicamente la nueva cubeta.** [STL de impresión](STL/01_superior_gris_guia_integrada.stl) · [OpenSCAD](OpenSCAD/01_superior_gris_guia_integrada.scad) · [Render interior](Renders/05_Cubeta_guia_integrada_interior.jpg) · [Render del conjunto](Renders/04_Cubeta_guia_integrada_conjunto.jpg). Para editar el SCAD, conserva la estructura de carpetas del repositorio: usa la [misma guía de la probeta](OpenSCAD/05_probeta_guia_integrada.scad) y la [referencia RC2 congelada](../v0.8.4/OpenSCAD/carcasa_RC2_congelada.scad).
+
+Pep probó la probeta con su cartucho el **23/12/2026** y confirmó que funciona. La geometría de esa probeta se ha transferido sin cambios. No necesitas imprimir la guía 05 suelta ni montar sus cuatro tornillos. No se han añadido nervios ni engrosado las paredes. La cubeta mantiene su altura de **58 mm** y el conjunto con el zócalo de 21 mm sigue midiendo **86 mm de alto**. Se reutilizan frontal RC2, retenedores, torretas, zócalo, difusor y base.
+
+## Laminar para buen acabado en la Kobra X
+
+- Déjala **tal como viene, con la cara exterior del techo contra la cama**. No gires ni reflejes el STL. Escala 100 %, en mm. Usa el mismo gris, perfil y ajustes de primera capa con que pasó la probeta; como punto de partida con boquilla 0,4 mm: capa de 0,20 mm, 4 perímetros, 5 capas superiores e inferiores y 18–22 % de relleno. Si el primer intento necesitó ayuda de adherencia, usa un brim exterior de 5–7 mm; evita que deje rebaba dentro de la boca. No cambies la compensación de primera capa para mejorar el acabado sin comprobar que la boca sigue ajustando.
+- **No la mandes a imprimir sin revisar la vista previa de soportes.** Los cuatro postes redondos de cierre sobresalen de las paredes hacia el interior. En esta orientación empiezan con una cara casi horizontal a unos **45 mm sobre la cama**; son la prioridad para soporte manual localizado en sus extremos interiores. Comprueba en la vista previa que el soporte alcanza las cuatro caras. No rellenes los agujeros de tornillo. Si la opción «solo desde la base» no llega, permite que el soporte nazca en una superficie interior no funcional y verifica que se pueda retirar.
+- Revisa también los puentes del frontal (en especial los alojamientos de retenedores) y el remate curvo de las rejillas traseras. Añade soporte solo si tu perfil deja trazos sin apoyo; evita marcar la cara exterior, la boca y llaves de la guía y las superficies de asiento del RC2. [Soportes pintados en Anycubic Slicer Next](https://wiki.anycubic.com/en/software-and-app/new-page-anycubic-slicer-beta%28orca-version%29/support-painting) · [Ajustes de puentes](https://wiki.anycubic.com/en/software-and-app/new-page-anycubic-slicer-beta%28orca-version%29/bridging).
+- La [criba geométrica de voladizos](Validacion/cubeta_guia_integrada_voladizos.json) orienta la revisión; no sustituye la vista previa del perfil de Pep, no es un G-code ni una prueba de calidad superficial.
+
+## Comprobar antes de montar el USB
+
+Después de retirar los soportes, prueba primero el frontal RC2 y el cartucho con la **cubeta suelta**, sin puente, servo ni corriente. El cartucho al derecho debe deslizarse y al revés frenarse sin apretar, igual que con la probeta. No pruebes la orientación invertida con conectores reales montados.
+
+Luego monta en seco y comprueba el asiento con el **USB-A y el USB-C reales**, y que el cable sale de cada funda sin pinzarse contra la base ni empujar el conector. No tomes los 33 mm de la probeta como medida de conexión: solo llegan a la referencia del puente desnudo. Si hay duda de asiento, prueba primero el mismo cartucho y conector fuera de la cubeta como comparación. No taladres la base ni ubiques el servo hasta aclarar ese ajuste.
+
+## Verificación digital del STL
+
+- [Malla exportada](Validacion/cubeta_guia_integrada_malla.json): 180 × 126 × 58 mm, 4.216 triángulos, un sólido cerrado, Z mínimo 0, sin aristas abiertas o no manifold ni caras degeneradas.
+- [Comparación OpenSCAD](Validacion/cubeta_guia_integrada_comparacion.json): diferencias simétricas vacías en la probeta frente a su zona de la cubeta, fuera de la huella permitida de la guía y sus cuatro fijaciones antiguas, y en la piel exterior superior. Control positivo: la diferencia global sí contiene 7,154 cm³. Así se conservan perfil, chaflán exterior, rejillas, postes de cierre y unión del RC2.
+- [Comprobaciones Blender](Validacion/cubeta_guia_integrada_montaje_CAD.json): sin solapes relevantes por encima de 0,035 mm³ entre cubeta y frontal RC2, retenedores, puente, torretas y zócalo de referencia. El plástico del Kingston al derecho pasa las nueve poses centradas desde Z53,02 hasta Z86; el ensayo invertido a Z78,75 da el contacto previsto. No certifica el acabado, el USB real, radios de cables ni el bloqueo. En los renders, el cartucho está presentado y la banda azul es ilustrativa.

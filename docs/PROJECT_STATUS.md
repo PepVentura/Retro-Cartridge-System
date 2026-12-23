@@ -10,7 +10,7 @@ Pep comprobó la entrada del cartucho y el espacio disponible para el bloqueo co
 
 [Archivos y guía de montaje](../hardware/carcasa/v0.8.5/README.md) · [Validación y orden posterior](../hardware/carcasa/v0.8.5/VALIDACION.md). El nuevo conjunto exterior nominal mide 180 × 126 × 86 mm (+10 mm en altura). La prueba de Pep no valida los STL nuevos, el fondo de inserción en el USB ni el bloqueo. El CAD señala un límite con la guía conservada cerca de Z57; primero se alinea el USB real, después se fija el servo. Hub abierto y desmontable, orientación no decidida. Pendiente el soporte para la tira LED azul de 9 × 1 mm antes de diseñar la base definitiva ([Incidencia #18](https://github.com/PepVentura/Retro-Cartridge-System/issues/18)).
 
-Pep prevé reimprimir la cubeta gris por acabado. Se publica la [probeta de guía integrada](../hardware/carcasa/v0.8.5/PROBETA_GUIA_INTEGRADA.md) antes de modificar la cubeta completa. Se conservan las dos llaves y las decisiones del resto del conjunto.
+Pep validó la probeta de guía integrada el 23/12/2026. Se publica la [cubeta gris con guía integrada](../hardware/carcasa/v0.8.5/CUBETA_GUIA_INTEGRADA.md) para resolver su reimpresión por acabado, sin cambios de exterior, unión RC2, rejillas ni resto del montaje. Falta montarla y comprobar el USB y sus cables.
 
 Las secciones siguientes documentan etapas históricas; la actualización v0.8.5 prevalece en lo que cambia.
 

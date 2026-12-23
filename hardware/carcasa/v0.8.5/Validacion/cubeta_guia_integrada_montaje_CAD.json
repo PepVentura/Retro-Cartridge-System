@@ -1,0 +1,98 @@
+{
+  "Frontal y retenedores con cubierta nueva": {
+    "pares": 6,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Zocalo actual con piezas conservadas": {
+    "pares": 10,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Torretas sobre plano de base y con puente": {
+    "pares": 22,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Puente bajo la cubierta": {
+    "pares": 5,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Insercion recta nominal del Kingston: nueve posiciones libres desde Z53,02": {
+    "pares": 45,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Limite nominal con guia integrada: Z50.75": {
+    "pares": 1,
+    "solapes_gt_0_035_mm3": [
+      {
+        "a": "cartucho_ref",
+        "b": "01_superior_gris_guia_integrada",
+        "mm3": 3.33388,
+        "bounds_xyz": [
+          [
+            -52.0,
+            52.0
+          ],
+          [
+            6.35,
+            10.65
+          ],
+          [
+            79.75,
+            80.818
+          ]
+        ]
+      }
+    ]
+  },
+  "Control de insercion invertida Z78,75 sin USB": {
+    "pares": 1,
+    "solapes_gt_0_035_mm3": [
+      {
+        "a": "cartucho_ref.010",
+        "b": "01_superior_gris_guia_integrada",
+        "mm3": 0.33088,
+        "bounds_xyz": [
+          [
+            -52.0,
+            52.0
+          ],
+          [
+            6.35,
+            10.65
+          ],
+          [
+            80.05,
+            80.818
+          ]
+        ]
+      }
+    ]
+  },
+  "Calibre cilindrico nominal de puente y torretas": {
+    "pares": 12,
+    "solapes_gt_0_035_mm3": []
+  },
+  "Control positivo": {
+    "pares": 1,
+    "solapes_gt_0_035_mm3": [
+      {
+        "a": "02_inferior_negra",
+        "b": "Cube",
+        "mm3": 800.0,
+        "bounds_xyz": [
+          [
+            -10.0,
+            10.0
+          ],
+          [
+            -10.0,
+            10.0
+          ],
+          [
+            2.0,
+            4.0
+          ]
+        ]
+      }
+    ]
+  }
+}

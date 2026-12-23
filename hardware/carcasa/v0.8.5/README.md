@@ -9,9 +9,9 @@
 
 [Conjunto montado](Renders/01_Conjunto_v085.jpg) · [Despiece](Renders/02_Despiece_v085.jpg) · [Decisiones y comprobaciones](VALIDACION.md). Los renders salen de las mallas reales. El cartucho del render está presentado en la guía, no conectado. Para editar el zócalo, conserva la estructura del repositorio: usa el [SCAD congelado de v0.8.4](../v0.8.4/OpenSCAD/carcasa_RC2_congelada.scad) como dependencia.
 
-## Guía integrada: solo probeta por ahora
+## Cubeta gris con guía integrada
 
-[Imprimir y probar la probeta](PROBETA_GUIA_INTEGRADA.md) antes de reimprimir la cubeta por acabado. La cubeta definitiva no está liberada; las torretas y el zócalo no cambian.
+Pep confirmó que funciona la probeta el 23/12/2026. La [cubeta completa con la guía integrada](CUBETA_GUIA_INTEGRADA.md) sustituye la anterior **solo si se va a reimprimir la parte gris**. Conserva la unión del frontal RC2, las rejillas y el perfil exterior. No imprimir una guía separada para esta cubeta. Las torretas y el zócalo no cambian.
 
 ## Impresión en Anycubic Kobra X
 

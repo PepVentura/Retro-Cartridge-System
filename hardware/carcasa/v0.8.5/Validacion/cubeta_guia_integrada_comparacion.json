@@ -1,0 +1,21 @@
+{
+  "local": "diferencia simetrica vacia",
+  "fuera_zona": "diferencia simetrica vacia",
+  "ambito": "diferencia simetrica vacia",
+  "control": {
+    "file": "control.stl",
+    "faces": 1368,
+    "nominal_mm": [
+      121.0,
+      29.0,
+      6.45
+    ],
+    "min_z": 69.15,
+    "components": 1,
+    "open_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "solid_cm3": 7.154
+  }
+}
